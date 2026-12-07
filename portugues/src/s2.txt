@@ -1,0 +1,179 @@
+== 2026-12-14 | Na padaria
+W comer | komér | comer | Vamos comer? | ¿Vamos a comer?
+W beber | bebér | beber | Quero beber água. | Quiero tomar agua.
+W comprar | komprár | comprar | Preciso comprar pão. | Necesito comprar pan.
+W pagar | pagár | pagar | Eu pago. | Yo pago.
+W dinheiro | yiñéiru | dinero | Não tenho dinheiro. | No tengo dinero.
+W real, reais | reáu, reáis | real, reales (moneda) | São dez reais. | Son diez reales.
+W preço | présu | precio | Qual é o preço? | ¿Cuál es el precio?
+W água | água | agua | Uma água sem gás. | Un agua sin gas.
+W café | kafé | café | Um café, por favor. | Un café, por favor.
+W cerveja | servéya | cerveza | Uma cerveja gelada! | ¡Una cerveza fría!
+W comida | komída | comida | A comida é ótima. | La comida es excelente.
+W conta | kónta | cuenta | A conta, por favor. | La cuenta, por favor.
+W cartão | kartãu | tarjeta | Posso pagar com cartão? | ¿Puedo pagar con tarjeta?
+W pouco | póuku | poco | Só um pouco. | Solo un poco.
+W outro, outra | óutru, óutra | otro, otra | Mais outro café! | ¡Otro café más!
+C Me vê um…, por favor | Me da un…, por favor | La forma natural de pedir en una barra o panadería. | Me vê um pão de queijo, por favor. | Me da un pan de queso, por favor.
+C Quanto custa? | ¿Cuánto cuesta? | Para preguntar el precio de algo; "Quanto é?" sirve igual. | Quanto custa esse? | ¿Cuánto cuesta este?
+S A Ana imagina o primeiro dia em São Paulo. | Ana imagina su primer día en São Paulo.
+S Ela entra numa padaria. | Entra a una panadería.
+S — Bom dia! Me vê um café e um pão de queijo, por favor. | —¡Buenos días! Me da un café y un pan de queso, por favor.
+S — Claro! Mais alguma coisa? | —¡Claro! ¿Algo más?
+S — Não, obrigada. Quanto custa? | —No, gracias. ¿Cuánto cuesta?
+S — São doze reais. | —Son doce reales.
+S — Posso pagar com cartão? | —¿Puedo pagar con tarjeta?
+S — Pode, sim! | —¡Claro que sí!
+
+== 2026-12-15 | Tá caro!
+W mesmo | mésmu | mismo; de verdad | É mesmo? | ¿De verdad?
+W grande | grányi | grande | Um suco grande. | Un jugo grande.
+W pequeno | pekénu | pequeño | Um café pequeno. | Un café pequeño.
+W novo, nova | nóvu, nóva | nuevo, nueva | Um celular novo. | Un celular nuevo.
+W velho, velha | véliu, vélia | viejo, vieja | O centro velho. | El centro viejo.
+W melhor | meliór | mejor | Esse é melhor. | Este es mejor.
+W pior | piór | peor | Hoje é pior. | Hoy es peor.
+W caro, cara | káru, kára | caro, cara | Tá muito caro! | ¡Está muy caro!
+W barato, barata | barátu, baráta | barato, barata | Aqui é mais barato. | Aquí es más barato.
+W quente | kénchi | caliente | O café tá quente. | El café está caliente.
+W frio, fria | fríu, fría | frío, fría | A água tá fria. | El agua está fría.
+W gelado, gelada | yeládu, yeláda | helado, bien frío | Uma cerveja bem gelada. | Una cerveza bien fría.
+W açúcar | asúkar | azúcar | Sem açúcar, por favor. | Sin azúcar, por favor.
+W leite | léichi | leche | Café com leite. | Café con leche.
+W pão | pãu | pan | Pão na chapa. | Pan a la plancha.
+C Tá caro! | ¡Está caro! | Para comentar o regatear en la calle o en ferias. | Nossa, tá caro! Faz um desconto? | ¡Uy, está caro! ¿Me hace un descuento?
+C Pode ser | Puede ser / Está bien | Para aceptar una opción sin mucho entusiasmo, muy común al pedir. | Café pequeno? — Pode ser. | ¿Café pequeño? —Está bien.
+S Na rua, a Ana vê uma barraca de sucos. | En la calle, Ana ve un puesto de jugos.
+S — Quanto é o suco grande? | —¿Cuánto es el jugo grande?
+S — Quinze reais. | —Quince reales.
+S — Nossa, tá caro! E o pequeno? | —¡Uy, está caro! ¿Y el pequeño?
+S — O pequeno é oito. | —El pequeño son ocho.
+S — Pode ser. Um pequeno, bem gelado, sem açúcar. | —Está bien. Uno pequeño, bien frío, sin azúcar.
+S — É melhor sem açúcar mesmo! | —¡De verdad es mejor sin azúcar!
+
+== 2026-12-16 | No restaurante
+W cardápio | kardápiu | menú, carta | O cardápio, por favor. | La carta, por favor.
+W garçom | garsón | mesero | O garçom já vem. | El mesero ya viene.
+W prato | prátu | plato | Um prato feito. | Un corrientazo.
+W copo | kópu | vaso ⚠ (vaso = florero) | Um copo de água. | Un vaso de agua.
+W carne | kárni | carne | Carne ou frango? | ¿Carne o pollo?
+W frango | frángu | pollo | Frango grelhado. | Pollo a la plancha.
+W peixe | péishi | pescado | O peixe é fresco. | El pescado es fresco.
+W arroz | arrós | arroz | Arroz e feijão. | Arroz y fríjoles.
+W feijão | feiyãu | fríjol | Feijão preto. | Fríjol negro.
+W salada | saláda | ensalada | Uma salada verde. | Una ensalada verde.
+W suco | súku | jugo | Suco de laranja. | Jugo de naranja.
+W sobremesa | sobremésa | postre ⚠ (no es sobremesa) | Tem sobremesa? | ¿Hay postre?
+W gorjeta | gorgéta | propina ⚠ (propina = soborno) | A gorjeta é dez por cento. | La propina es el diez por ciento.
+W pedido | pedídu | pedido | Meu pedido não chegou. | Mi pedido no llegó.
+W pronto, pronta | próntu, prónta | listo, lista | Tá pronto! | ¡Está listo!
+C A conta, por favor | La cuenta, por favor | Para pedir la cuenta; en Brasil casi nunca la traen sin pedirla. | Moço, a conta, por favor! | ¡Señor, la cuenta, por favor!
+C Pra levar | Para llevar | Cuando pides comida para llevar; también "pra viagem". | É pra levar, obrigada. | Es para llevar, gracias.
+S No almoço, a Ana vai a um restaurante. | Al almuerzo, Ana va a un restaurante.
+S O garçom traz o cardápio. | El mesero trae la carta.
+S Ela pede frango, arroz, feijão e salada. | Pide pollo, arroz, fríjol y ensalada.
+S — E pra beber? | —¿Y para tomar?
+S — Um suco de manga, por favor. | —Un jugo de mango, por favor.
+S Depois, ela não quer sobremesa. | Después, no quiere postre.
+S — A conta, por favor. A gorjeta está incluída? | —La cuenta, por favor. ¿La propina está incluida?
+
+== 2026-12-17 | Na loja
+W loja | lóya | tienda | A loja abre às dez. | La tienda abre a las diez.
+W mercado | merkádu | mercado, supermercado | Vou ao mercado. | Voy al supermercado.
+W roupa | rópa | ropa | Roupa de praia. | Ropa de playa.
+W tamanho | tamáñu | talla, tamaño | Tem outro tamanho? | ¿Tiene otra talla?
+W cor | kor | color | Que cor você quer? | ¿Qué color quieres?
+W bolsa | bólsa | bolso, cartera ⚠ | Minha bolsa é preta. | Mi bolso es negro.
+W sacola | sakóla | bolsa (de compras) | Quer sacola? | ¿Quiere bolsa?
+W troco | tróku | vuelto, cambio | Fica com o troco. | Quédese con el vuelto.
+W desconto | deskóntu | descuento | Tem desconto? | ¿Hay descuento?
+W presente | prezénchi | regalo; presente | Um presente pra minha mãe. | Un regalo para mi mamá.
+W aceitar | aseitár | aceptar | Vocês aceitam cartão? | ¿Aceptan tarjeta?
+W trocar | trokár | cambiar | Posso trocar? | ¿Puedo cambiarlo?
+W custar | kustár | costar | Custa muito. | Cuesta mucho.
+W vender | vendér | vender | Vocês vendem chinelo? | ¿Venden chanclas?
+W procurar | prokurár | buscar | Estou procurando um vestido. | Estoy buscando un vestido.
+C Aceita cartão? | ¿Acepta tarjeta? | Pregunta clave antes de comprar en ferias o puestos. | Aceita cartão ou só dinheiro? | ¿Acepta tarjeta o solo efectivo?
+C Posso pagar no Pix? | ¿Puedo pagar con Pix? | El Pix es el pago instantáneo que usa todo Brasil; se paga con QR. | Posso pagar no Pix? Qual é a chave? | ¿Puedo pagar con Pix? ¿Cuál es la llave?
+S A Ana entra numa loja de roupa de praia. | Ana entra a una tienda de ropa de playa.
+S — Oi! Estou procurando um biquíni. | —¡Hola! Estoy buscando un bikini.
+S — Que cor e que tamanho? | —¿Qué color y qué talla?
+S — Verde, tamanho M. Quanto custa? | —Verde, talla M. ¿Cuánto cuesta?
+S — Noventa reais, mas no Pix tem desconto. | —Noventa reales, pero con Pix hay descuento.
+S — Ótimo! Posso pagar no Pix? | —¡Genial! ¿Puedo pagar con Pix?
+S — Claro! Quer sacola? | —¡Claro! ¿Quiere bolsa?
+
+== 2026-12-18 | Os números
+W zero, dois, três | zéru, dóis, tres | cero, dos, tres | Dois cafés. | Dos cafés.
+W quatro, cinco, seis | kuátru, sínku, séis | cuatro, cinco, seis | Somos quatro. | Somos cuatro.
+W meia | méia | seis (al dictar números); media | Meu quarto é o meia. | Mi cuarto es el seis.
+W sete, oito, nove | séchi, óitu, nóvi | siete, ocho, nueve | Às oito. | A las ocho.
+W dez, onze, doze | des, ónzi, dózi | diez, once, doce | Dez minutos. | Diez minutos.
+W quinze | kínzi | quince | Quinze dias no Brasil. | Quince días en Brasil.
+W vinte | vínchi | veinte | Vinte reais. | Veinte reales.
+W trinta, quarenta | trínta, kuarénta | treinta, cuarenta | Trinta graus! | ¡Treinta grados!
+W cinquenta | sinkuénta | cincuenta | Cinquenta por cento. | Cincuenta por ciento.
+W cem, cento | sein, séntu | cien, ciento | Cento e vinte. | Ciento veinte.
+W mil | miu | mil | Mil reais. | Mil reales.
+W metade | metáyi | mitad | Metade do preço. | Mitad de precio.
+W primeiro, primeira | priméiru, priméira | primero, primera | Primeira vez no Rio. | Primera vez en Rio.
+W segundo | segúndu | segundo | Só um segundo! | ¡Solo un segundo!
+W número | númeru | número | Qual é seu número? | ¿Cuál es tu número?
+C Quanto é? / São … reais | ¿Cuánto es? / Son … reales | La pregunta y respuesta más común al pagar. | Quanto é? — São trinta e cinco reais. | ¿Cuánto es? —Son treinta y cinco reales.
+C Só isso, obrigada | Solo eso, gracias | Para cerrar el pedido cuando preguntan "Mais alguma coisa?". | Mais alguma coisa? — Só isso, obrigada. | ¿Algo más? —Solo eso, gracias.
+S A Bia ensina os números pra Ana. | Bia le enseña los números a Ana.
+S — No Brasil, seis é "meia" no telefone. | —En Brasil, seis es "meia" en el teléfono.
+S — Sério? Então meu número é três, meia, meia… | —¿En serio? Entonces mi número es tres, seis, seis…
+S — Isso! E quanto é cinquenta mais vinte? | —¡Eso! ¿Y cuánto es cincuenta más veinte?
+S — Setenta! | —¡Setenta!
+S — Muito bem! Primeira vez e já sabe tudo. | —¡Muy bien! Primera vez y ya sabes todo.
+
+== 2026-12-19 | Que horas são?
+W hora | óra | hora | Que horas são? | ¿Qué hora es?
+W minuto | minútu | minuto | Cinco minutos! | ¡Cinco minutos!
+W semana | semána | semana | Uma semana no Rio. | Una semana en Rio.
+W mês | mes | mes | No mês que vem. | El próximo mes.
+W ano | ánu | año | Este ano. | Este año.
+W manhã | mañã | mañana (parte del día) | De manhã cedo. | Temprano en la mañana.
+W tarde | tárde | tarde | À tarde eu trabalho. | En la tarde trabajo.
+W noite | nóichi | noche | Hoje à noite. | Esta noche.
+W cedo | sédu | temprano | Acordo cedo. | Me despierto temprano.
+W meio-dia | méiu yía | mediodía | Ao meio-dia. | Al mediodía.
+W fim de semana | fin yi semána | fin de semana | Bom fim de semana! | ¡Buen fin de semana!
+W segunda-feira | segúnda féira | lunes ⚠ (los días se cuentan) | Na segunda eu volto. | El lunes vuelvo.
+W sexta-feira | sésta féira | viernes | Sexta tem festa! | ¡El viernes hay fiesta!
+W sábado, domingo | sábadu, domíngu | sábado, domingo | No domingo, praia. | El domingo, playa.
+W vez | ves | vez | Uma vez por semana. | Una vez por semana.
+C Que horas são? | ¿Qué hora es? | Pregunta básica; responden "São três horas" o "É uma hora". | Desculpa, que horas são? | Perdón, ¿qué hora es?
+C A que horas abre? | ¿A qué hora abre? | Para museos, tiendas y restaurantes; también "A que horas fecha?". | A que horas abre o museu? | ¿A qué hora abre el museo?
+S A Ana organiza a semana. | Ana organiza su semana.
+S De segunda a sexta, ela trabalha de manhã e à tarde. | De lunes a viernes, trabaja en la mañana y en la tarde.
+S À noite, ela estuda português. | En la noche, estudia portugués.
+S No sábado, ela fala com a Bia ao meio-dia. | El sábado, habla con Bia al mediodía.
+S — Bia, que horas são aí no Rio? | —Bia, ¿qué hora es allá en Rio?
+S — Aqui são duas horas, duas a mais que em Bogotá. | —Aquí son las dos, dos más que en Bogotá.
+
+== 2026-12-20 | Que delícia!
+W abrir | abrír | abrir | Pode abrir a porta? | ¿Puedes abrir la puerta?
+W fechar | fechár | cerrar | A loja fecha às oito. | La tienda cierra a las ocho.
+W aberto, aberta | abértu, abérta | abierto, abierta | Tá aberto? | ¿Está abierto?
+W fechado, fechada | fecháda | cerrado, cerrada | Domingo tá fechado. | El domingo está cerrado.
+W cheio, cheia | chéiu, chéia | lleno, llena | O restaurante tá cheio. | El restaurante está lleno.
+W livre | lívri | libre | Essa mesa tá livre? | ¿Esta mesa está libre?
+W tomar | tomár | tomar | Vamos tomar um café? | ¿Vamos a tomar un café?
+W pedir | pedír | pedir | Vou pedir uma pizza. | Voy a pedir una pizza.
+W trazer | trazér | traer | Pode trazer mais gelo? | ¿Puede traer más hielo?
+W levar | levár | llevar | Vou levar este. | Me llevo este.
+W servir | servír | servir | Serve duas pessoas. | Sirve para dos personas.
+W escolher | eskolér | escoger | Difícil escolher! | ¡Difícil escoger!
+W ajudar | ayudár | ayudar | Posso ajudar? | ¿Puedo ayudar?
+W gostoso, gostosa | gostósu, gostósa | rico, sabroso | Muito gostoso! | ¡Muy rico!
+W mesa | méza | mesa | Uma mesa pra dois. | Una mesa para dos.
+C Tem mesa livre? | ¿Hay mesa libre? | Al llegar a un restaurante o bar. | Boa noite! Tem mesa livre pra três? | ¡Buenas noches! ¿Hay mesa libre para tres?
+C Que delícia! | ¡Qué delicia! | Elogio típico de la comida… y de cualquier cosa rica: un día de playa, un baño. | Esse açaí? Que delícia! | ¿Este açaí? ¡Qué delicia!
+S Domingo à noite, a Ana chega num bar. | Domingo en la noche, Ana llega a un bar.
+S — Boa noite! Tem mesa livre? | —¡Buenas noches! ¿Hay mesa libre?
+S — Tá cheio, mas aquela ali tá livre. | —Está lleno, pero aquella de allá está libre.
+S Ela escolhe um pastel e uma caipirinha. | Escoge una empanada y una caipiriña.
+S O garçom traz tudo muito rápido. | El mesero trae todo muy rápido.
+S — Que delícia! Vou pedir outro! | —¡Qué delicia! ¡Voy a pedir otro!

@@ -1,0 +1,181 @@
+== 2026-12-07 | Oi, Bia!
+W não | nãu | no | Não, obrigada. | No, gracias.
+W sim | sin | sí | Sim, claro. | Sí, claro.
+W eu | éu | yo | Eu sou a Ana. | Yo soy Ana.
+W você | vosê | tú, usted | E você? | ¿Y tú?
+W é | é | es (de ser) | É muito bom. | Es muy bueno.
+W um, uma | un, úma | un, una | Um café, por favor. | Un café, por favor.
+W o, a | u, a | el, la | A casa é grande. | La casa es grande.
+W e | i | y | Eu e você. | Tú y yo.
+W de | yi | de | Sou de Bogotá. | Soy de Bogotá.
+W que | ki | que, qué | O que é isso? | ¿Qué es eso?
+W isso | ísu | eso | Isso é bom. | Eso es bueno.
+W bem | bein | bien | Tudo bem. | Todo bien.
+W muito | múintu | muy, mucho | Muito obrigada! | ¡Muchas gracias!
+W obrigado, obrigada | obrigádu, obrigáda | gracias (lo dice él / ella) | Obrigada, Bia! | ¡Gracias, Bia!
+W tudo | túdu | todo | Tudo certo. | Todo en orden.
+C Oi, tudo bem? | Hola, ¿cómo vas? | El saludo informal más común de Brasil. Se responde con "Tudo bem" o "Tudo ótimo". | Oi, Bia! Tudo bem? | ¡Hola, Bia! ¿Cómo vas?
+C Tudo ótimo, e você? | Todo genial, ¿y tú? | Respuesta automática al saludo: siempre devuelve la pregunta. | Tudo ótimo, e você? | Todo genial, ¿y tú?
+S Oi, eu sou a Ana. | Hola, soy Ana.
+S Eu sou de Bogotá, na Colômbia. | Soy de Bogotá, en Colombia.
+S A Bia é do Brasil. | Bia es de Brasil.
+S — Oi, Ana! Tudo bem? | —¡Hola, Ana! ¿Cómo vas?
+S — Tudo ótimo, e você? | —Todo genial, ¿y tú?
+S — Muito bem, obrigada! | —¡Muy bien, gracias!
+S Isso é muito bom. | Eso es muy bueno.
+
+== 2026-12-08 | A aula online
+W com | con | con | Café com leite. | Café con leche.
+W para, pra | pára, pra | para | Isso é pra você. | Esto es para ti.
+W em | ein | en | Eu moro em Bogotá. | Vivo en Bogotá.
+W no, na | nu, na | en el, en la | Ela está na casa. | Ella está en la casa.
+W do, da | du, da | del, de la | Sou da Colômbia. | Soy de Colombia.
+W mas | mas | pero | Mas é difícil. | Pero es difícil.
+W se | si | si; se | Se você quer, tudo bem. | Si quieres, está bien.
+W me | mi | me | Me ajuda? | ¿Me ayudas?
+W por | por | por | Por favor. | Por favor.
+W ele, ela | éli, éla | él, ella | Ela é do Rio. | Ella es de Rio.
+W aqui | akí | aquí | Estou aqui. | Estoy aquí.
+W lá | lá | allá | Ela mora lá. | Ella vive allá.
+W também | tanbéin | también | Eu também! | ¡Yo también!
+W mais | mais | más | Mais um café. | Un café más.
+W só | só | solo | Só um pouco. | Solo un poco.
+C Com licença | Con permiso | Para pasar entre gente, entrar o interrumpir con educación. | Com licença, posso passar? | Con permiso, ¿puedo pasar?
+C Desculpa! | ¡Perdón! | Para disculparte por algo pequeño, como chocar con alguien. | Desculpa, não vi você. | Perdón, no te vi.
+S A Bia mora no Rio. | Bia vive en Rio.
+S A Ana mora em Bogotá. | Ana vive en Bogotá.
+S Elas falam pela internet. | Ellas hablan por internet.
+S A Bia fala português e um pouco de espanhol. | Bia habla portugués y un poco de español.
+S — Ana, você fala português? | —Ana, ¿hablas portugués?
+S — Só um pouco, mas quero falar mais! | —¡Solo un poco, pero quiero hablar más!
+S — Eu também quero falar espanhol. | —Yo también quiero hablar español.
+
+== 2026-12-09 | Não entendi!
+W está, tá | está, tá | está | Tá tudo bem. | Todo está bien.
+W tem | tein | tiene; hay | Tem café? | ¿Hay café?
+W vai | vai | va | Ela vai pro Rio. | Ella va a Rio.
+W sou | sou | soy | Sou designer. | Soy diseñadora.
+W fazer (faço, faz) | fasér | hacer | O que você faz? | ¿Qué haces?
+W poder (posso, pode) | podér | poder | Posso entrar? | ¿Puedo entrar?
+W querer (quero, quer) | kerér | querer | Quero um café. | Quiero un café.
+W saber (sei, sabe) | sabér | saber | Eu não sei. | No sé.
+W agora | agóra | ahora | Agora não. | Ahora no.
+W onde | ónyi | dónde | Onde você mora? | ¿Dónde vives?
+W como | cómu | cómo; como | Como se diz? | ¿Cómo se dice?
+W quando | kuándu | cuándo | Quando você vai? | ¿Cuándo vas?
+W quem | kein | quién | Quem é ela? | ¿Quién es ella?
+W por que, porque | por kê, pórke | por qué, porque | Por que não? | ¿Por qué no?
+W devagar | yevagár | despacio | Fala devagar, por favor. | Habla despacio, por favor.
+C Não entendi | No entendí | Tu salvavidas: dilo sin miedo cuando te pierdas. | Desculpa, não entendi. | Perdón, no entendí.
+C Pode repetir? | ¿Puede repetir? | Pide que te lo digan otra vez; suma "mais devagar" si van rápido. | Pode repetir mais devagar? | ¿Puede repetir más despacio?
+S A Bia fala muito rápido. | Bia habla muy rápido.
+S — Ana, quando você vai pro Brasil? | —Ana, ¿cuándo vas a Brasil?
+S — Desculpa, não entendi. Pode repetir? | —Perdón, no entendí. ¿Puedes repetir?
+S — Quando você vai pro Brasil? | —¿Cuándo vas a Brasil?
+S — Ah! Eu vou em janeiro. | —¡Ah! Voy en enero.
+S — E onde você vai ficar? | —¿Y dónde te vas a quedar?
+S — Em São Paulo e no Rio! | —¡En São Paulo y en Rio!
+
+== 2026-12-10 | Valeu, Bia!
+W dizer (digo, diz) | yisér | decir | O que ela diz? | ¿Qué dice ella?
+W falar | falár | hablar | Eu falo espanhol. | Hablo español.
+W ver (vejo, vê) | vér | ver | Eu vejo o mar. | Veo el mar.
+W dar (dou, dá) | dár | dar | Me dá um minuto. | Dame un minuto.
+W ficar | fikár | quedarse; ponerse | Vou ficar no Rio. | Me voy a quedar en Rio.
+W achar (acho) | achár | creer, pensar; encontrar | Eu acho que sim. | Creo que sí.
+W vir (venho, vem) | vir | venir | Vem cá! | ¡Ven acá!
+W nada | náda | nada | Não é nada. | No es nada.
+W coisa | kóiza | cosa | Uma coisa boa. | Una cosa buena.
+W gente | yénchi | gente; a gente = nosotros | A gente vai junto. | Vamos juntas.
+W dia | yía | día | Que dia é hoje? | ¿Qué día es hoy?
+W hoje | óyi | hoy | Hoje não posso. | Hoy no puedo.
+W amanhã | amañã | mañana | Até amanhã! | ¡Hasta mañana!
+W ontem | óntein | ayer | Ontem foi bom. | Ayer estuvo bien.
+W certo | sértu | cierto, correcto | Tá certo. | Está bien.
+C Valeu! | ¡Gracias! / ¡Listo! | El "gracias" informal más usado en Brasil, también para despedirse. | Valeu pela ajuda! | ¡Gracias por la ayuda!
+C Beleza! | ¡Listo! / ¡Bacano! | Sirve para "de acuerdo", "todo bien" y como saludo: "E aí, beleza?" | Amanhã às dez? Beleza! | ¿Mañana a las diez? ¡Listo!
+S Hoje a Ana tem aula com a Bia. | Hoy Ana tiene clase con Bia.
+S — Ana, a gente fala amanhã também? | —Ana, ¿hablamos mañana también?
+S — Beleza! Amanhã às oito? | —¡Listo! ¿Mañana a las ocho?
+S — Certo! E o que você vai fazer hoje? | —¡Bien! ¿Y qué vas a hacer hoy?
+S — Hoje? Nada! Vou ficar em casa. | —¿Hoy? ¡Nada! Me voy a quedar en casa.
+S — Valeu, Bia! Até amanhã! | —¡Gracias, Bia! ¡Hasta mañana!
+
+== 2026-12-11 | Prazer, Ana!
+W nós | nós | nosotros | Nós somos amigas. | Somos amigas.
+W eles, elas | élis, élas | ellos, ellas | Elas são do Rio. | Ellas son de Rio.
+W meu, minha | méu, míña | mi (masc., fem.) | Minha casa é aqui. | Mi casa es aquí.
+W seu, sua | séu, súa | tu, su | Qual é seu nome? | ¿Cuál es tu nombre?
+W nosso, nossa | nósu, nósa | nuestro, nuestra | Nossa! | ¡Wow! (también "nuestra")
+W esse, essa | ési, ésa | ese, esa | Essa música é linda. | Esa canción es linda.
+W este, esta | éschi, ésta | este, esta | Este é meu amigo. | Este es mi amigo.
+W aquele, aquela | akéli, akéla | aquel, aquella | Aquele prédio ali. | Aquel edificio de allá.
+W ainda | aínda | todavía | Ainda não sei. | Todavía no sé.
+W sempre | sénpri | siempre | Sempre falo com ela. | Siempre hablo con ella.
+W nunca | núnka | nunca | Nunca fui ao Brasil. | Nunca he ido a Brasil.
+W então | entãu | entonces | Então, vamos? | Entonces, ¿vamos?
+W bom, boa | bon, bóa | bueno, buena | Boa ideia! | ¡Buena idea!
+W nome | nómi | nombre | Meu nome é Ana. | Mi nombre es Ana.
+W claro | kláru | claro | Claro que sim! | ¡Claro que sí!
+C Prazer! | ¡Mucho gusto! | Al conocer a alguien; también "Muito prazer". | Prazer, eu sou a Ana. | Mucho gusto, soy Ana.
+C Bom dia! / Boa tarde! / Boa noite! | ¡Buenos días! / tardes / noches | Igual que en español, pero en singular. "Boa noite" saluda y despide. | Bom dia, tudo bem? | Buenos días, ¿cómo va?
+S A Bia tem um amigo em São Paulo. | Bia tiene un amigo en São Paulo.
+S O nome dele é Lucas. | Su nombre es Lucas.
+S — Lucas, essa é minha amiga Ana. | —Lucas, esta es mi amiga Ana.
+S — Prazer, Ana! Você é de onde? | —¡Mucho gusto, Ana! ¿De dónde eres?
+S — Muito prazer! Sou de Bogotá. | —¡Mucho gusto! Soy de Bogotá.
+S — Nossa! Eu nunca fui à Colômbia. | —¡Wow! Nunca he ido a Colombia.
+S — Então você tem que ir! | —¡Entonces tienes que ir!
+
+== 2026-12-12 | Até logo!
+W passar | pasár | pasar | Vou passar uma semana lá. | Voy a pasar una semana allá.
+W deixar | deishár | dejar | Deixa comigo! | ¡Déjamelo a mí!
+W chegar | chegár | llegar | Cheguei! | ¡Llegué!
+W conhecer | koñesér | conocer | Quero conhecer o Rio. | Quiero conocer Rio.
+W pensar | pensár | pensar | Estou pensando. | Estoy pensando.
+W sair | saír | salir | Vamos sair hoje? | ¿Salimos hoy?
+W gostar (de) | gostár | gustar (gostar DE algo) | Eu gosto de samba. | Me gusta la samba.
+W olhar | oliár | mirar | Olha isso! | ¡Mira esto!
+W esperar | esperár | esperar | Espera um pouco. | Espera un poco.
+W precisar (de) | presizár | necesitar | Preciso de ajuda. | Necesito ayuda.
+W até | até | hasta | Até sexta! | ¡Hasta el viernes!
+W depois | depóis | después | Depois a gente fala. | Después hablamos.
+W antes | ánchis | antes | Antes do jantar. | Antes de la cena.
+W logo | lógu | pronto, enseguida | Já volto, logo logo. | Ya vuelvo, en un ratico.
+W tchau | chau | chao | Tchau, Bia! | ¡Chao, Bia!
+C Até logo! | ¡Hasta luego! | La despedida neutra; "Até mais!" es igual de común. | Tchau, até logo! | ¡Chao, hasta luego!
+C Me chamo… | Me llamo… | Otra forma de presentarte, igual que en español. | Oi! Me chamo Ana. | ¡Hola! Me llamo Ana.
+S Hoje é sábado. | Hoy es sábado.
+S A Ana quer sair, mas precisa estudar. | Ana quiere salir, pero necesita estudiar.
+S Ela gosta muito de música brasileira. | Le gusta mucho la música brasileña.
+S Ela olha o mapa do Rio e pensa na viagem. | Mira el mapa de Rio y piensa en el viaje.
+S Depois, ela fala com a Bia. | Después, habla con Bia.
+S — Preciso sair agora. Até logo! | —Tengo que salir ahora. ¡Hasta luego!
+S — Tchau, Ana! Até amanhã! | —¡Chao, Ana! ¡Hasta mañana!
+
+== 2026-12-13 | Que legal!
+W vida | vída | vida | Que vida boa! | ¡Qué buena vida!
+W pessoa | pesóa | persona | Ela é uma ótima pessoa. | Es una gran persona.
+W homem | ómein | hombre | Aquele homem é o pai dela. | Aquel hombre es su papá.
+W mulher | muliér | mujer | Uma mulher forte. | Una mujer fuerte.
+W amigo, amiga | amígu, amíga | amigo, amiga | Ela é minha amiga. | Es mi amiga.
+W cara | kára | cara; "man", tipo (informal) | Cara, que legal! | ¡Parce, qué bacano!
+W família | família | familia | Minha família é grande. | Mi familia es grande.
+W mãe | mãi | mamá, madre | Minha mãe mora aqui. | Mi mamá vive aquí.
+W pai | pai | papá, padre | Meu pai é engenheiro. | Mi papá es ingeniero.
+W filho, filha | fíliu, fília | hijo, hija | Ela tem uma filha. | Tiene una hija.
+W irmão, irmã | irmãu, irmã | hermano, hermana | Meu irmão mora em Cali. | Mi hermano vive en Cali.
+W casa | kása | casa | Estou em casa. | Estoy en casa.
+W trabalho | trabáliu | trabajo | Muito trabalho hoje. | Mucho trabajo hoy.
+W ótimo, ótima | ótchimu, ótchima | excelente, genial | Que ótimo! | ¡Qué genial!
+W difícil, fácil | yifísil, fásil | difícil, fácil | Português não é difícil! | ¡El portugués no es difícil!
+C Que legal! | ¡Qué bacano! | La reacción positiva más brasileña; "legal" = chévere. | Você vai pro Carnaval? Que legal! | ¿Vas al Carnaval? ¡Qué bacano!
+C Sério? | ¿En serio? | Para mostrar sorpresa e interés en una conversación. | Sério? Você nunca foi? | ¿En serio? ¿Nunca has ido?
+S A Ana fala da família dela. | Ana habla de su familia.
+S — Minha mãe e meu pai moram em Bogotá. | —Mi mamá y mi papá viven en Bogotá.
+S — E você tem irmão? | —¿Y tienes hermanos?
+S — Tenho! Ele trabalha muito. | —¡Sí! Él trabaja mucho.
+S — Sério? Meu irmão também! | —¿En serio? ¡Mi hermano también!
+S — E sua família vai pro Brasil com você? | —¿Y tu familia va contigo a Brasil?
+S — Não, vou com amigos. | —No, voy con amigos.
+S — Que legal! | —¡Qué bacano!

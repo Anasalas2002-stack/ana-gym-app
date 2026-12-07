@@ -1,0 +1,101 @@
+== 2027-01-18 | Bora!
+W bloco | blóku | bloco (comparsa de calle) | Que bloco é esse? | ¿Qué bloco es este?
+W fantasia | fantazía | disfraz ⚠ | Gostei da sua fantasia! | ¡Me gustó tu disfraz!
+W abadá | abadá | camiseta oficial del bloco | Comprei o abadá. | Compré la camiseta del bloco.
+W desfile | desfíli | desfile | O desfile das escolas. | El desfile de las escuelas.
+W escola de samba | eskóla yi sámba | escuela de samba | Minha escola é a Mangueira. | Mi escuela es Mangueira.
+W samba | sámba | samba | Samba no pé! | ¡A bailar samba!
+W sambódromo | sambódromu | sambódromo | Ingresso pro Sambódromo. | Boleta para el Sambódromo.
+W marchinha | marchíña | canción típica de carnaval | Todo mundo canta as marchinhas. | Todos cantan las marchinhas.
+W folia | folía | fiesta, parranda de carnaval | Bora pra folia! | ¡A la parranda!
+W confete | konféchi | confeti | Confete pra todo lado. | Confeti por todos lados.
+W purpurina | purpurína | escarcha, brillantina | Cara cheia de purpurina. | Cara llena de brillantina.
+W trio elétrico | tríu elétriku | camión con banda en vivo | Atrás do trio elétrico. | Detrás del trío eléctrico.
+W fantasiado, fantasiada | fantaziádu, fantaziáda | disfrazado, disfrazada | Todo mundo fantasiado! | ¡Todos disfrazados!
+W carnaval | karnaváu | carnaval | O melhor carnaval do mundo. | El mejor carnaval del mundo.
+W alegoria | alegoría | carroza (del desfile) | Que alegoria enorme! | ¡Qué carroza tan enorme!
+C Bora! | ¡Vamos! | Lo más carioca para "vamos"; también "Bora lá!". | Bora pro bloco? — Bora! | ¿Vamos al bloco? —¡Vamos!
+C Que bloco tem hoje? | ¿Qué bloco hay hoy? | Para enterarte de los blocos del día (hay cientos). | Que bloco tem hoje em Ipanema? | ¿Qué bloco hay hoy en Ipanema?
+S O Carnaval do Rio tem duas partes. | El Carnaval de Rio tiene dos partes.
+S Nas ruas, tem centenas de blocos com música e fantasias. | En las calles hay cientos de blocos con música y disfraces.
+S No Sambódromo, as escolas de samba fazem o desfile. | En el Sambódromo, las escuelas de samba hacen el desfile.
+S Cada escola tem uma bateria enorme. | Cada escuela tiene una batería enorme.
+S — Ana, qual vai ser sua fantasia? | —Ana, ¿cuál va a ser tu disfraz?
+S — Surpresa! Mas vai ter muita purpurina. | —¡Sorpresa! Pero va a tener mucha brillantina.
+S — Bora! | —¡Vamos!
+
+== 2027-01-19 | Tô curtindo!
+W bebida | bebída | bebida | Bebida gelada! | ¡Bebida fría!
+W caipirinha | kaipiríña | caipiriña | Uma caipirinha de limão. | Una caipiriña de limón.
+W gelo | yélu | hielo | Com bastante gelo. | Con bastante hielo.
+W garrafa | garráfa | botella | Uma garrafa de água. | Una botella de agua.
+W lata | láta | lata | Uma lata de cerveja. | Una lata de cerveza.
+W barraca | barráka | puesto, carpa | A barraca da praia. | El puesto de la playa.
+W ambulante | ambulánchi | vendedor ambulante | Compra do ambulante. | Cómprale al vendedor ambulante.
+W galera | galéra | combo, la gente | E aí, galera! | ¡Qué más, gente!
+W turma | túrma | grupo, parche | Minha turma chegou. | Llegó mi parche.
+W paquera | pakéra | coqueteo; el que te gusta | Ele é minha paquera. | Es el que me gusta.
+W solteiro, solteira | soltéiru, soltéira | soltero, soltera | Tá solteira? | ¿Estás soltera?
+W namorado, namorada | namorádu, namoráda | novio, novia | Ela tem namorado. | Tiene novio.
+W encontro | enkóntru | cita; encuentro | Um encontro amanhã. | Una cita mañana.
+W curtir | kurchír | disfrutar | Curti muito! | ¡Disfruté mucho!
+W fim | fin | fin | No fim da festa. | Al final de la fiesta.
+C Tô curtindo! | ¡Lo estoy disfrutando! | La frase del Carnaval. | Tá gostando do Rio? — Tô curtindo demais! | ¿Te gusta Rio? —¡Lo estoy disfrutando muchísimo!
+C Vamos juntos? | ¿Vamos juntos? | Para unirte a otro grupo en un bloco o fiesta. | Vocês vão pro bloco? Vamos juntos? | ¿Van al bloco? ¿Vamos juntos?
+S No bloco, a Ana conhece uma galera de Minas. | En el bloco, Ana conoce un parche de Minas.
+S Eles compram caipirinha de um ambulante. | Le compran caipiriña a un vendedor ambulante.
+S — De onde vocês são? | —¿De dónde son?
+S — De Belo Horizonte! Vocês vão pro próximo bloco? Vamos juntos? | —¡De Belo Horizonte! ¿Van al próximo bloco? ¿Vamos juntos?
+S — Bora! | —¡Vamos!
+S — E aí, Ana, tá gostando? | —¿Y qué, Ana, te está gustando?
+S — Tô curtindo muito! | —¡Lo estoy disfrutando mucho!
+
+== 2027-01-20 | Cadê você?
+W morro | mórru | cerro | O Morro Dois Irmãos. | El cerro Dos Hermanos.
+W calçada | kausáda | andén, acera | Anda na calçada. | Camina por el andén.
+W orla | órla | malecón, paseo frente al mar | Correr na orla. | Correr por el malecón.
+W sombra | sómbra | sombra | Vamos pra sombra! | ¡Vamos a la sombra!
+W areia | aréia | arena | A areia tá quente. | La arena está caliente.
+W mergulhar | merguliár | zambullirse | Bora mergulhar! | ¡A zambullirse!
+W nadar | nadár | nadar | Sei nadar. | Sé nadar.
+W biquíni | bikíni | bikini | Biquíni novo. | Bikini nuevo.
+W chinelo | chinélu | chancla | Chinelo de dedo. | Chancla.
+W óculos | ókulus | gafas | Óculos de sol. | Gafas de sol.
+W boné | boné | gorra | Esqueci o boné. | Olvidé la gorra.
+W canga | kánga | pareo, toalla de playa | Estica a canga. | Extiende el pareo.
+W guarda-sol | guárda sóu | parasol | Aluga um guarda-sol. | Alquila un parasol.
+W cadeira | kadéira | silla | Duas cadeiras, por favor. | Dos sillas, por favor.
+W quiosque | kiósk | quiosco (de playa) | O quiosque do posto nove. | El quiosco del puesto nueve.
+C Cadê você? | ¿Dónde estás? | "Cadê" = dónde está; súper útil para encontrarse en la multitud. | Cadê você? Tô no quiosque. | ¿Dónde estás? Estoy en el quiosco.
+C Bora pra praia! | ¡Vamos a la playa! | El plan por defecto en Rio. | Tá sol! Bora pra praia! | ¡Hay sol! ¡Vamos a la playa!
+S Um dia de praia em Ipanema. | Un día de playa en Ipanema.
+S A Ana aluga duas cadeiras e um guarda-sol. | Ana alquila dos sillas y un parasol.
+S A areia tá muito quente! | ¡La arena está muy caliente!
+S A Laura vai mergulhar e some na multidão. | Laura se va a zambullir y desaparece entre la gente.
+S A Ana manda mensagem: — Cadê você? | Ana le escribe: —¿Dónde estás?
+S — Tô no quiosque do posto nove! | —¡Estoy en el quiosco del puesto nueve!
+
+== 2027-01-21 | Tá bombando!
+W muvuca | muvúka | aglomeración, gentío | Que muvuca! | ¡Qué gentío!
+W multidão | multidãu | multitud | Uma multidão na rua. | Una multitud en la calle.
+W suado, suada | suádu, suáda | sudado, sudada | Tô toda suada. | Estoy toda sudada.
+W rouco, rouca | róuku, róuka | ronco, ronca | Fiquei rouca de cantar. | Quedé ronca de cantar.
+W cansaço | kansásu | cansancio | Que cansaço! | ¡Qué cansancio!
+W ritmo | rítimu | ritmo | Que ritmo! | ¡Qué ritmo!
+W batucada | batukáda | percusión, tamborada | A batucada começou. | Empezó la tamborada.
+W tambor | tambór | tambor | O som do tambor. | El sonido del tambor.
+W apito | apítu | pito, silbato | O apito do mestre. | El pito del maestro.
+W pandeiro | pandéiru | pandereta | Ele toca pandeiro. | Él toca pandereta.
+W cavaquinho | kavakíñu | guitarrita del samba | Samba com cavaquinho. | Samba con cavaquinho.
+W letra | létra | letra (de canción) | Sei a letra! | ¡Me sé la letra!
+W refrão | refrãu | coro, estribillo | Canta o refrão! | ¡Canta el coro!
+W palco | páuku | tarima | Em cima do palco. | Encima de la tarima.
+W sentar | sentár | sentarse | Vamos sentar um pouco. | Sentémonos un rato.
+C Tá bombando! | ¡Está a reventar! / ¡Está buenísimo! | Para una fiesta o un lugar lleno de energía. | O bloco tá bombando! | ¡El bloco está buenísimo!
+C Que horas sai o bloco? | ¿A qué hora sale el bloco? | Los blocos tienen hora de salida y recorrido. | Que horas sai o bloco da Lapa? | ¿A qué hora sale el bloco de Lapa?
+S Último dia de Carnaval. | Último día de Carnaval.
+S — Que horas sai o bloco? | —¿A qué hora sale el bloco?
+S — Às duas, mas a muvuca já começou! | —A las dos, ¡pero el gentío ya empezó!
+S A batucada começa e todo mundo canta o refrão. | Empieza la tamborada y todo el mundo canta el coro.
+S A Ana tá suada, rouca e muito feliz. | Ana está sudada, ronca y muy feliz.
+S — Tá bombando! | —¡Está buenísimo!

@@ -1,0 +1,148 @@
+== 2027-01-22 | Simulação: aeroporto + Uber
+W chegada | chegáda | llegada | Portão de chegada. | Puerta de llegada.
+W saída | saída | salida | Onde é a saída? | ¿Dónde está la salida?
+W desembarque | dezembárki | desembarque (llegadas) | Te espero no desembarque. | Te espero en llegadas.
+W embarque | embárki | embarque | O embarque começa às cinco. | El embarque empieza a las cinco.
+W imigração | imigrasãu | migración | A fila da imigração. | La fila de migración.
+W alfândega | alfándega | aduana | Nada a declarar na alfândega. | Nada que declarar en la aduana.
+W esteira | estéira | banda (de equipaje) | Esteira número três. | Banda número tres.
+W carrinho | karríñu | carrito | Pega um carrinho. | Coge un carrito.
+W destino | destínu | destino | Qual é o destino? | ¿Cuál es el destino?
+W placa | pláka | placa | A placa do carro. | La placa del carro.
+W porta-malas | pórta málas | baúl (del carro) | A mala vai no porta-malas. | La maleta va en el baúl.
+W cinto | síntu | cinturón | Coloca o cinto. | Ponte el cinturón.
+W assento | aséntu | asiento | Assento da janela. | Asiento de ventana.
+W viagem | viáyein | viaje | Boa viagem! | ¡Buen viaje!
+W turista | turísta | turista | Sou turista. | Soy turista.
+C Motivo da viagem? — Turismo | ¿Motivo del viaje? —Turismo | Lo que te preguntan en migración. | Quanto tempo vai ficar? — Quinze dias. | ¿Cuánto tiempo se va a quedar? —Quince días.
+C Você é o motorista do Uber? | ¿Eres el conductor del Uber? | Confirma placa y nombre antes de subir. | Oi! Você é o Carlos? A placa é essa? | ¡Hola! ¿Eres Carlos? ¿Es esta la placa?
+S — Bom dia! Passaporte, por favor. Motivo da viagem? | —¡Buenos días! Pasaporte, por favor. ¿Motivo del viaje?
+S — Turismo. | —Turismo.
+S — Quanto tempo vai ficar no Brasil? | —¿Cuánto tiempo se va a quedar en Brasil?
+S — Quinze dias, em São Paulo e no Rio. | —Quince días, en São Paulo y en Rio.
+S — Boa viagem! | —¡Buen viaje!
+S (Na saída do desembarque) | (A la salida de llegadas)
+S — Oi! Você é o Carlos, do Uber? | —¡Hola! ¿Eres Carlos, del Uber?
+S — Sou! Ana? Pode colocar a mala no porta-malas. | —¡Sí! ¿Ana? Puedes poner la maleta en el baúl.
+S — Obrigada! O destino é a Vila Madalena. | —¡Gracias! El destino es Vila Madalena.
+S — Beleza. Coloca o cinto, tá? Tem trânsito, uns quarenta minutos. | —Listo. Ponte el cinturón, ¿sí? Hay tráfico, unos cuarenta minutos.
+S — Tudo bem! É minha primeira vez em São Paulo. | —¡Está bien! Es mi primera vez en São Paulo.
+S — Bem-vinda! Você vai adorar. | —¡Bienvenida! Te va a encantar.
+
+== 2027-01-23 | Simulação: hostel + restaurante
+W hóspede | óspedyi | huésped | Só para hóspedes. | Solo para huéspedes.
+W diária | yiária | noche (tarifa por día) | A diária é cem reais. | La noche cuesta cien reales.
+W café da manhã | kafé da mañã | desayuno | O café da manhã tá incluído? | ¿El desayuno está incluido?
+W cozinha | kozíña | cocina | Posso usar a cozinha? | ¿Puedo usar la cocina?
+W armário | armáriu | casillero, armario | O armário tem cadeado? | ¿El casillero tiene candado?
+W cadeado | kadeádu | candado | Trouxe meu cadeado. | Traje mi candado.
+W lençol | lensóu | sábana | Lençol e toalha. | Sábana y toalla.
+W travesseiro | travesséiru | almohada | Mais um travesseiro? | ¿Otra almohada?
+W ar-condicionado | ar kondisionádu | aire acondicionado | Tem ar-condicionado? | ¿Hay aire acondicionado?
+W ventilador | ventiladór | ventilador | Só ventilador. | Solo ventilador.
+W barulho | barúliu | ruido | Muito barulho! | ¡Mucho ruido!
+W silêncio | silénsiu | silencio | Silêncio depois das dez. | Silencio después de las diez.
+W limpo, limpa | límpu, límpa | limpio, limpia | O quarto tá limpo. | El cuarto está limpio.
+W sujo, suja | súyu, súya | sucio, sucia | O banheiro tá sujo. | El baño está sucio.
+W couvert | kuvér | entrada cobrada (pan, música) | O couvert é opcional? | ¿El couvert es opcional?
+C O café da manhã tá incluído? | ¿El desayuno está incluido? | Pregunta clave al hacer check-in. | A diária é com café da manhã incluído? | ¿La noche incluye el desayuno?
+C Tem alguma coisa sem carne? | ¿Hay algo sin carne? | Para pedir opciones en el menú. | Tem alguma coisa sem carne no cardápio? | ¿Hay algo sin carne en la carta?
+S — Boa tarde! Tenho uma reserva no nome de Ana Salas. | —¡Buenas tardes! Tengo una reserva a nombre de Ana Salas.
+S — Bem-vinda! Quatro diárias, quarto compartilhado. | —¡Bienvenida! Cuatro noches, cuarto compartido.
+S — O café da manhã tá incluído? | —¿El desayuno está incluido?
+S — Tá, das sete às dez. O armário precisa de cadeado. | —Sí, de siete a diez. El casillero necesita candado.
+S — Beleza. E a senha do wi-fi? | —Listo. ¿Y la clave del wifi?
+S (À noite, no restaurante) | (En la noche, en el restaurante)
+S — Boa noite! Mesa pra quatro, por favor. | —¡Buenas noches! Mesa para cuatro, por favor.
+S — Claro. Aqui o cardápio. O couvert é dez reais, tá? | —Claro. Aquí está la carta. El couvert son diez reales, ¿sí?
+S — Tem alguma coisa sem carne? | —¿Hay algo sin carne?
+S — Tem a moqueca de banana, é uma delícia. | —Hay moqueca de plátano, es una delicia.
+S — Então uma moqueca e quatro caipirinhas! | —¡Entonces una moqueca y cuatro caipiriñas!
+S — No fim: A conta, por favor. Pode dividir no cartão? | —Al final: La cuenta, por favor. ¿Se puede dividir con tarjeta?
+
+== 2027-01-24 | Simulação: carro alugado
+W aluguel | aluguéu | alquiler | Aluguel de carro. | Alquiler de carro.
+W habilitação | abilitasãu | licencia de conducción | Sua habilitação, por favor. | Su licencia, por favor.
+W tanque | tánki | tanque | Tanque cheio. | Tanque lleno.
+W pneu | pinéu | llanta | O pneu furou. | Se pinchó la llanta.
+W freio | fréiu | freno | O freio tá bom. | El freno está bien.
+W volante | volánchi | timón | Quem vai no volante? | ¿Quién maneja?
+W marcha | márcha | cambio (marcha) | Carro com marcha ou automático? | ¿Carro mecánico o automático?
+W estrada | estráda | carretera | A estrada pro litoral. | La carretera a la costa.
+W rodovia | rodovía | autopista | Pela rodovia dos Imigrantes. | Por la autopista Imigrantes.
+W curva | kúrva | curva | Muita curva na serra. | Muchas curvas en la sierra.
+W ponte | pónchi | puente | Depois da ponte. | Después del puente.
+W velocidade | velosidáyi | velocidad | Olha a velocidade! | ¡Ojo con la velocidad!
+W radar | radár | cámara de velocidad | Tem radar aqui. | Aquí hay cámara.
+W quilômetro | kilômetru | kilómetro | Faltam vinte quilômetros. | Faltan veinte kilómetros.
+W litro | lítru | litro | Quanto custa o litro? | ¿Cuánto cuesta el litro?
+C Completa, por favor | Lleno, por favor | En la bomba; o "cinquenta reais de gasolina". | Gasolina comum. Completa, por favor. | Gasolina corriente. Lleno, por favor.
+C O carro tá com problema | El carro tiene un problema | Para llamar a la empresa de alquiler. | Oi, o carro tá com problema no pneu. | Hola, el carro tiene un problema con la llanta.
+S — Bom dia! Tenho uma reserva de aluguel de carro. | —¡Buenos días! Tengo una reserva de alquiler de carro.
+S — Habilitação e cartão de crédito, por favor. | —Licencia y tarjeta de crédito, por favor.
+S — Aqui estão. O carro é automático? | —Aquí están. ¿El carro es automático?
+S — É sim. Vem com tanque cheio e precisa voltar cheio. | —Sí. Viene con tanque lleno y debe volver lleno.
+S — E tem pedágio no caminho pra praia? | —¿Y hay peaje en el camino a la playa?
+S — Tem, pode pagar no cartão. Cuidado com os radares! | —Sí, puede pagar con tarjeta. ¡Cuidado con las cámaras!
+S (No posto, três dias depois) | (En la bomba, tres días después)
+S — Completa, por favor. Gasolina comum. | —Lleno, por favor. Gasolina corriente.
+S — Pix ou cartão? | —¿Pix o tarjeta?
+S — Cartão, no crédito. Obrigada! | —Tarjeta, a crédito. ¡Gracias!
+
+== 2027-01-25 | Simulação: bloco e gente nova
+W concentração | konsentrasãu | punto de salida del bloco | A concentração é na praça. | El punto de salida es en la plaza.
+W trajeto | trayétu | recorrido | Qual é o trajeto? | ¿Cuál es el recorrido?
+W combinado | kombinádu | acordado, trato | Tá combinado! | ¡Trato hecho!
+W ponto de encontro | póntu yi enkóntru | punto de encuentro | Nosso ponto de encontro. | Nuestro punto de encuentro.
+W apelido | apelídu | apodo ⚠ (apellido = sobrenome) | Meu apelido é Ana. | Mi apodo es Ana.
+W sobrenome | sobrenómi | apellido | Qual é seu sobrenome? | ¿Cuál es tu apellido?
+W convite | konvíchi | invitación | Obrigada pelo convite! | ¡Gracias por la invitación!
+W conhecido, conhecida | koñesídu, koñesída | conocido, conocida | Um conhecido meu. | Un conocido mío.
+W sorriso | sorrízu | sonrisa | Que sorriso! | ¡Qué sonrisa!
+W conversa | konvérsa | conversación | Uma conversa boa. | Una buena conversación.
+W papo | pápu | charla | Bom papo! | ¡Buena charla!
+W piada | piáda | chiste | Conta uma piada! | ¡Cuenta un chiste!
+W risada | rizáda | carcajada | Muita risada. | Muchas carcajadas.
+W companhia | kompañía | compañía | Ótima companhia! | ¡Excelente compañía!
+W despedida | despedída | despedida | Festa de despedida. | Fiesta de despedida.
+C Prazer em te conhecer! | ¡Un placer conocerte! | Para despedirte de alguien que acabas de conocer. | Foi um prazer te conhecer! Bom carnaval! | ¡Fue un placer conocerte! ¡Buen carnaval!
+C Tá combinado! | ¡Trato hecho! | Para cerrar un plan. | Amanhã às duas na praça? Tá combinado! | ¿Mañana a las dos en la plaza? ¡Trato hecho!
+S — Oi! Adorei sua fantasia! Como você se chama? | —¡Hola! ¡Me encantó tu disfraz! ¿Cómo te llamas?
+S — Obrigado! Sou o Rafa. E você? | —¡Gracias! Soy Rafa. ¿Y tú?
+S — Ana, sou de Bogotá. Primeira vez no Carnaval! | —Ana, soy de Bogotá. ¡Primera vez en el Carnaval!
+S — Que legal! Seu português é muito bom. | —¡Qué bacano! Tu portugués es muy bueno.
+S — Valeu! Estudei todo dia. Que horas sai o bloco? | —¡Gracias! Estudié todos los días. ¿A qué hora sale el bloco?
+S — Às quatro. A concentração é aqui na praça. | —A las cuatro. El punto de salida es aquí en la plaza.
+S — Amanhã tem outro bloco? | —¿Mañana hay otro bloco?
+S — Tem, em Santa Teresa. Vamos juntos? Me passa seu WhatsApp. | —Sí, en Santa Teresa. ¿Vamos juntos? Pásame tu WhatsApp.
+S — Beleza! Ponto de encontro às duas, tá combinado! | —¡Listo! Punto de encuentro a las dos, ¡trato hecho!
+S — Prazer em te conhecer, Ana! | —¡Un placer conocerte, Ana!
+
+== 2027-01-26 | Simulação: sobrevivência + boa viagem!
+W embaixada | embaisháda | embajada | A embaixada da Colômbia. | La embajada de Colombia.
+W consulado | konsuládu | consulado | O consulado fica no centro. | El consulado queda en el centro.
+W delegacia | delegasía | estación de policía | Onde fica a delegacia? | ¿Dónde queda la estación de policía?
+W ocorrência | okorrénsia | denuncia (boletim de ocorrência) | Fazer um boletim de ocorrência. | Poner una denuncia.
+W furto | fúrtu | robo (sin violencia) | Foi furto no metrô. | Fue un robo en el metro.
+W assalto | asáutu | atraco | Teve um assalto. | Hubo un atraco.
+W pronto-socorro | próntu sokórru | urgencias (hospital) | Vamos pro pronto-socorro. | Vamos a urgencias.
+W ambulância | ambulánsia | ambulancia | Chama uma ambulância! | ¡Llama una ambulancia!
+W bombeiro | bombéiru | bombero | Liga pros bombeiros. | Llama a los bomberos.
+W urgência | urgénsia | urgencia | É urgente! | ¡Es urgente!
+W telefone | telefóni | teléfono | Qual é o telefone? | ¿Cuál es el teléfono?
+W contato | kontátu | contacto | Contato de emergência. | Contacto de emergencia.
+W guarda | guárda | guardia, policía | Pergunta pro guarda. | Pregúntale al policía.
+W sumir | sumír | desaparecer | Meu celular sumiu! | ¡Mi celular desapareció!
+W boa viagem | bóa viáyein | buen viaje | Boa viagem, Ana! | ¡Buen viaje, Ana!
+C Estou perdida | Estoy perdida | Para pedir ayuda cuando no sabes dónde estás. | Com licença, estou perdida. Onde fica o metrô? | Disculpe, estoy perdida. ¿Dónde queda el metro?
+C Roubaram meu celular | Me robaron el celular | Para reportar un robo (en la delegacia o a un policía). | Moço, roubaram meu celular agora! | ¡Señor, me acaban de robar el celular!
+S — Com licença, estou perdida. Pode me ajudar? | —Disculpe, estoy perdida. ¿Me puede ayudar?
+S — Claro! Pra onde você vai? | —¡Claro! ¿Para dónde va?
+S — Pra Copacabana. Meu celular sumiu e não tenho mapa. | —A Copacabana. Mi celular desapareció y no tengo mapa.
+S — Foi furto? Tem uma delegacia ali na esquina. | —¿Fue un robo? Hay una estación de policía allí en la esquina.
+S — Acho que sim. Vou lá fazer o boletim de ocorrência. | —Creo que sí. Voy allá a poner la denuncia.
+S — Depois pega o metrô, estação Cardeal Arcoverde. | —Después toma el metro, estación Cardeal Arcoverde.
+S — Muito obrigada! Você é muito gentil. | —¡Muchas gracias! Es muy amable.
+S — De nada! Boa sorte e boa viagem! | —¡De nada! ¡Buena suerte y buen viaje!
+S A Ana sorri: em um mês, ela aprendeu a se virar em português. | Ana sonríe: en un mes, aprendió a defenderse en portugués.
+S Amanhã, Brasil! | ¡Mañana, Brasil!

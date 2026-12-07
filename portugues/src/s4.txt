@@ -1,0 +1,137 @@
+== 2026-12-28 | De onde você é?
+W país | país | país | Que país lindo! | ¡Qué país tan lindo!
+W mundo | múndu | mundo | O mundo todo. | El mundo entero.
+W língua | língua | idioma; lengua | Falo três línguas. | Hablo tres idiomas.
+W idade | idáyi | edad | Qual é sua idade? | ¿Cuál es tu edad?
+W morar | morár | vivir (residir) | Onde você mora? | ¿Dónde vives?
+W viver | vivér | vivir | Viver no Rio é bom. | Vivir en Rio es bueno.
+W nascer | nasér | nacer | Nasci em Bogotá. | Nací en Bogotá.
+W estrangeiro, estrangeira | estranyéiru, estranyéira | extranjero, extranjera | Sou estrangeira. | Soy extranjera.
+C De onde você é? | ¿De dónde eres? | La pregunta que más te van a hacer en Brasil. | De onde você é? — Sou da Colômbia! | ¿De dónde eres? —¡Soy de Colombia!
+C Você mora aqui? | ¿Vives aquí? | Para seguir la conversación con alguien que conoces. | Você mora aqui ou tá de férias? | ¿Vives aquí o estás de vacaciones?
+S Em São Paulo, a Ana conhece uma moça no hostel. | En São Paulo, Ana conoce a una muchacha en el hostal.
+S — De onde você é? | —¿De dónde eres?
+S — Sou colombiana, de Bogotá. E você? | —Soy colombiana, de Bogotá. ¿Y tú?
+S — Nasci em Recife, mas moro aqui. | —Nací en Recife, pero vivo aquí.
+S — Você fala muito bem português! | —¡Hablas muy bien portugués!
+S — Obrigada! Estou aprendendo. | —¡Gracias! Estoy aprendiendo.
+
+== 2026-12-29 | Eu adoro…
+W viajar | viayár | viajar | Adoro viajar. | Me encanta viajar.
+W ler | ler | leer | Gosto de ler. | Me gusta leer.
+W escrever | eskrevér | escribir | Escreve aqui. | Escribe aquí.
+W jogar | yogár | jugar (un juego) | Jogar futebol. | Jugar fútbol.
+W assistir | asistír | ver (TV, películas) | Assistir um filme. | Ver una película.
+W filme | fíumi | película | Que filme bom! | ¡Qué buena película!
+W livro | lívru | libro | Estou lendo um livro. | Estoy leyendo un libro.
+W futebol | futibóu | fútbol | Você torce pra qual time? | ¿De qué equipo eres hincha?
+C O que você gosta de fazer? | ¿Qué te gusta hacer? | Para conocer a alguien; "gostar DE" siempre lleva "de". | O que você gosta de fazer no fim de semana? | ¿Qué te gusta hacer el fin de semana?
+C Eu adoro… | Me encanta… | Más fuerte que "gosto de"; los brasileños lo usan muchísimo. | Eu adoro samba! | ¡Me encanta la samba!
+S A Ana e a moça conversam no café da manhã. | Ana y la muchacha conversan en el desayuno.
+S — O que você gosta de fazer? | —¿Qué te gusta hacer?
+S — Eu adoro viajar e ler. E você? | —Me encanta viajar y leer. ¿Y tú?
+S — Eu gosto de futebol e de assistir filmes. | —Me gusta el fútbol y ver películas.
+S — Futebol? Você torce pra qual time? | —¿Fútbol? ¿De qué equipo eres hincha?
+S — Pro Flamengo, claro! | —¡Del Flamengo, claro!
+
+== 2026-12-30 | Que saudade!
+W triste | trísti | triste | Por que você tá triste? | ¿Por qué estás triste?
+W contente | konténchi | contento | Tô contente. | Estoy contenta.
+W animado, animada | animádu, animáda | entusiasmado, con ánimo | Tô animada pra viagem! | ¡Estoy emocionada por el viaje!
+W nervoso, nervosa | nervósu, nervósa | nervioso, nerviosa | Fico nervosa. | Me pongo nerviosa.
+W preocupado, preocupada | preokupádu | preocupado | Não fica preocupada. | No te preocupes.
+W tranquilo, tranquila | trankuílu, trankuíla | tranquilo, tranquila | Tudo tranquilo. | Todo tranquilo.
+W saudade | saudáyi | nostalgia, extrañar | Que saudade! | ¡Cómo te extraño!
+W medo | médu | miedo | Tenho medo. | Tengo miedo.
+C Que saudade! | ¡Cómo te extraño! / ¡Qué nostalgia! | La palabra más brasileña: extrañar a alguien o algo. | Que saudade de você! | ¡Cómo te extraño!
+C Fica tranquila! | ¡Tranquila! | Para calmar a alguien ("ficar" = ponerse, quedarse). | Fica tranquila, vai dar tudo certo. | Tranquila, todo va a salir bien.
+S Falta menos de um mês pra viagem. | Falta menos de un mes para el viaje.
+S A Ana tá animada, mas um pouco nervosa. | Ana está emocionada, pero un poco nerviosa.
+S — Bia, tenho medo de não entender nada! | —¡Bia, me da miedo no entender nada!
+S — Fica tranquila! Você já fala muito. | —¡Tranquila! Ya hablas mucho.
+S — E já tenho saudade do Rio sem conhecer! | —¡Y ya extraño Rio sin conocerlo!
+
+== 2026-12-31 | Feliz Ano Novo!
+W fogos | fógus | fuegos artificiales | Os fogos em Copacabana! | ¡Los fuegos en Copacabana!
+W branco, branca | bránku, bránka | blanco, blanca | Roupa branca. | Ropa blanca.
+W meia-noite | méia nóichi | medianoche | À meia-noite. | A la medianoche.
+W sorte | sórchi | suerte | Boa sorte! | ¡Buena suerte!
+W desejar | dezeyár | desear | Desejo tudo de bom. | Te deseo todo lo mejor.
+W onda | ónda | ola | Pular sete ondas. | Saltar siete olas.
+W virada | viráda | cambio de año | A virada do ano. | La llegada del año nuevo.
+W promessa | promésa | promesa | Minha promessa: falar português! | Mi promesa: ¡hablar portugués!
+C Feliz Ano Novo! | ¡Feliz Año Nuevo! | El saludo de hoy a medianoche. | Feliz Ano Novo, Bia! | ¡Feliz Año Nuevo, Bia!
+C Tudo de bom! | ¡Todo lo mejor! | Para desear lo mejor en cumpleaños, viajes y año nuevo. | Tudo de bom pra você em 2027! | ¡Todo lo mejor para ti en 2027!
+S No Rio, o Réveillon é na praia de Copacabana. | En Rio, el Año Nuevo es en la playa de Copacabana.
+S As pessoas usam roupa branca. | La gente se viste de blanco.
+S À meia-noite, tem fogos e todo mundo pula sete ondas. | A medianoche hay fuegos y todo el mundo salta siete olas.
+S Cada onda é um desejo. | Cada ola es un deseo.
+S — Feliz Ano Novo, Ana! Tudo de bom! | —¡Feliz Año Nuevo, Ana! ¡Todo lo mejor!
+
+== 2027-01-01 | Faz tempo!
+W às vezes | as vézis | a veces | Às vezes eu esqueço. | A veces se me olvida.
+W todo dia | tódu yía | todos los días | Estudo todo dia. | Estudio todos los días.
+W quase | kuázi | casi | Quase pronto! | ¡Casi listo!
+W enquanto | enkuántu | mientras | Enquanto isso… | Mientras tanto…
+W durante | duránchi | durante | Durante a viagem. | Durante el viaje.
+W desde | désdi | desde | Desde dezembro. | Desde diciembre.
+W próximo, próxima | prósimu, prósima | próximo, próxima | Semana que vem, na próxima. | La semana entrante, en la próxima.
+W passado, passada | pasádu, pasáda | pasado, pasada | Ano passado. | El año pasado.
+C Faz tempo! | ¡Hace rato! | Para cuando no ves a alguien hace mucho, o algo pasó hace tiempo. | Oi! Faz tempo, hein? | ¡Hola! Hace rato, ¿no?
+C De vez em quando | De vez en cuando | Para hablar de frecuencia. | De vez em quando eu vou à praia. | De vez en cuando voy a la playa.
+S Primeiro dia do ano. | Primer día del año.
+S A Ana estuda português quase todo dia desde dezembro. | Ana estudia portugués casi todos los días desde diciembre.
+S Às vezes é difícil, mas ela não para. | A veces es difícil, pero no para.
+S Ela liga pra uma amiga de São Paulo. | Llama a una amiga de São Paulo.
+S — Ana! Faz tempo! Tudo bem? | —¡Ana! ¡Hace rato! ¿Cómo vas?
+
+== 2027-01-02 | Que chato!
+W alto, alta | áutu, áuta | alto, alta | Ele é muito alto. | Es muy alto.
+W baixo, baixa | báishu, báisha | bajo, baja | Fala baixo. | Habla bajito.
+W bonito, bonita | bonítu, boníta | bonito, bonita | Que bonito! | ¡Qué bonito!
+W feio, feia | féiu, féia | feo, fea | Não é feio. | No es feo.
+W jovem | yóvein | joven | Ela é jovem. | Es joven.
+W simpático, simpática | simpátiku | amable, agradable | O garçom é simpático. | El mesero es amable.
+W chato, chata | chátu, cháta | aburrido, fastidioso ⚠ | Que filme chato! | ¡Qué película tan aburrida!
+W engraçado, engraçada | engrasádu, engrasáda | gracioso, chistoso | Ele é muito engraçado. | Es muy chistoso.
+W inteligente | inteliyénchi | inteligente | Uma pessoa inteligente. | Una persona inteligente.
+W louco, louca | lóuku, lóuka | loco, loca | Tá louca? | ¿Estás loca?
+W gentil | yenchíu | amable | Você é muito gentil. | Eres muy amable.
+W sozinho, sozinha | sozíñu, sozíña | solo, sola | Viajo sozinha. | Viajo sola.
+W cabelo | kabélu | pelo, cabello | Cabelo cacheado. | Pelo crespo.
+W loiro, loira | lóiru, lóira | rubio, rubia | Ela é loira. | Es rubia.
+W moreno, morena | morénu, moréna | moreno, morena | Moreno de praia. | Bronceado de playa.
+C Você é muito gentil | Eres muy amable | Para agradecer un favor o un cumplido. | Obrigada pela ajuda, você é muito gentil! | ¡Gracias por la ayuda, eres muy amable!
+C Que chato! | ¡Qué pereza! / ¡Qué mal! | Para reaccionar a algo aburrido o una mala noticia. | O show foi cancelado? Que chato! | ¿Cancelaron el concierto? ¡Qué mal!
+S A Ana descreve os amigos que vão com ela. | Ana describe a los amigos que van con ella.
+S O Felipe é alto, moreno e muito engraçado. | Felipe es alto, moreno y muy chistoso.
+S A Laura é loira, simpática e inteligente. | Laura es rubia, amable e inteligente.
+S O Juan é baixo e um pouco chato de manhã. | Juan es bajito y un poco fastidioso en la mañana.
+S — E você, Ana? | —¿Y tú, Ana?
+S — Eu sou a louca que estuda português todo dia! | —¡Yo soy la loca que estudia portugués todos los días!
+
+== 2027-01-03 | Não lembro
+W conversar | konversár | conversar | Vamos conversar? | ¿Conversamos?
+W perguntar | perguntár | preguntar | Posso perguntar uma coisa? | ¿Puedo preguntar algo?
+W responder | respondér | responder | Ela não respondeu. | No respondió.
+W explicar | esplikár | explicar | Pode explicar de novo? | ¿Puedes explicar de nuevo?
+W entender | entendér | entender | Entendi tudo! | ¡Entendí todo!
+W lembrar | lembrár | recordar, acordarse | Não lembro. | No me acuerdo.
+W esquecer | eskesér | olvidar | Esqueci o nome. | Olvidé el nombre.
+W acreditar | akredítár | creer | Não acredito! | ¡No lo puedo creer!
+W parecer | paresér | parecer | Parece fácil. | Parece fácil.
+W sentir | sentír | sentir | Sinto muito. | Lo siento mucho.
+W mudar | mudár | cambiar; mudarse | Mudou tudo. | Cambió todo.
+W tentar | tentár | intentar | Vou tentar. | Voy a intentar.
+W conseguir | konsegír | lograr, poder | Consegui! | ¡Lo logré!
+W ganhar | gañár | ganar; recibir | Ganhei um presente. | Me dieron un regalo.
+W mostrar | mostrár | mostrar | Me mostra? | ¿Me muestras?
+C Não lembro | No me acuerdo | Útil cuando se te olvida una palabra: "não lembro a palavra". | Desculpa, não lembro seu nome. | Perdón, no me acuerdo de tu nombre.
+C Faz sentido | Tiene sentido | Para decir que entendiste la lógica de algo. | Ah, agora faz sentido! | ¡Ah, ahora tiene sentido!
+S A Ana conversa com a Bia por vídeo. | Ana conversa con Bia por video.
+S — Bia, como se diz "olvidar"? Não lembro! | —Bia, ¿cómo se dice "olvidar"? ¡No me acuerdo!
+S — Esquecer. E "acordarse" é lembrar. | —Esquecer. Y "acordarse" es lembrar.
+S — Ah, faz sentido! E "acordar"? | —¡Ah, tiene sentido! ¿Y "acordar"?
+S — Acordar é despertar! Cuidado! | —¡Acordar es despertarse! ¡Cuidado!
+S — Não acredito! Português é engraçado. | —¡No lo puedo creer! El portugués es chistoso.
+S — Mas você tá conseguindo, Ana! | —¡Pero lo estás logrando, Ana!

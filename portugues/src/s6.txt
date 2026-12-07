@@ -1,0 +1,176 @@
+== 2027-01-11 | Pode me ajudar?
+W ajuda | ayúda | ayuda | Preciso de ajuda. | Necesito ayuda.
+W perigo | perígu | peligro | Tem perigo aqui? | ¿Es peligroso aquí?
+W polícia | polísia | policía | Chama a polícia! | ¡Llama a la policía!
+W hospital | ospitáu | hospital | O hospital mais perto. | El hospital más cercano.
+W emergência | emeryénsia | emergencia | É uma emergência! | ¡Es una emergencia!
+W ladrão | ladrãu | ladrón | Pega o ladrão! | ¡Cojan al ladrón!
+W roubar | roubár | robar | Roubaram meu celular. | Me robaron el celular.
+W perder | perdér | perder | Perdi a chave. | Perdí la llave.
+W carteira | kartéira | billetera | Cadê minha carteira? | ¿Dónde está mi billetera?
+W seguro, segura | segúru, segúra | seguro, segura | Esse bairro é seguro? | ¿Este barrio es seguro?
+W cuidado | kuidádu | cuidado | Cuidado com o celular! | ¡Cuidado con el celular!
+W socorro | sokórru | auxilio, socorro | Socorro! | ¡Auxilio!
+W acidente | asidénchi | accidente | Teve um acidente. | Hubo un accidente.
+W quebrar | kebrár | romper, dañar | Quebrei o óculos. | Se me rompieron las gafas.
+W machucar | machukár | lastimar(se) | Machuquei o pé. | Me lastimé el pie.
+C Pode me ajudar? | ¿Me puede ayudar? | La frase clave para pedir ayuda a cualquier persona. | Com licença, pode me ajudar? | Disculpe, ¿me puede ayudar?
+C Perdi meu… / minha… | Perdí mi… | Para reportar algo perdido. | Perdi minha carteira no metrô. | Perdí mi billetera en el metro.
+S Na praia, a Laura não acha a carteira. | En la playa, Laura no encuentra su billetera.
+S — Ana, perdi minha carteira! | —¡Ana, perdí mi billetera!
+S A Ana fala com um salva-vidas. | Ana habla con un salvavidas.
+S — Com licença, pode me ajudar? Minha amiga perdeu a carteira. | —Disculpe, ¿me puede ayudar? Mi amiga perdió la billetera.
+S — Calma! Às vezes alguém acha e traz pra cá. | —¡Calma! A veces alguien la encuentra y la trae acá.
+S Dez minutos depois, um menino traz a carteira. | Diez minutos después, un niño trae la billetera.
+S — Que sorte! Cuidado da próxima vez! | —¡Qué suerte! ¡Cuidado la próxima vez!
+
+== 2027-01-12 | No crédito ou no débito?
+W Pix | piks | Pix (pago instantáneo) | Aceita Pix? | ¿Acepta Pix?
+W banco | bánku | banco | O banco fecha às quatro. | El banco cierra a las cuatro.
+W caixa | káisha | caja; cajero | Pague no caixa. | Pague en la caja.
+W sacar | sakár | sacar (dinero) | Preciso sacar dinheiro. | Necesito sacar dinero.
+W moeda | moéda | moneda | Tem moeda? | ¿Tiene monedas?
+W câmbio | kámbiu | cambio (de divisas) | Casa de câmbio. | Casa de cambio.
+W nota | nóta | billete; nota | Uma nota de cem. | Un billete de cien.
+W cobrar | kobrár | cobrar | Quanto você cobra? | ¿Cuánto cobra?
+W taxa | tásha | tarifa, comisión | Tem taxa? | ¿Hay comisión?
+W recibo | resíbu | recibo | Me dá o recibo? | ¿Me da el recibo?
+W parcela | parséla | cuota | Em três parcelas. | En tres cuotas.
+W à vista | a vísta | de contado | À vista tem desconto. | De contado hay descuento.
+W crédito | krédyitu | crédito | No crédito. | Con crédito.
+W débito | débitu | débito | No débito, por favor. | Con débito, por favor.
+W valor | valór | valor, monto | Qual é o valor? | ¿Cuál es el valor?
+C Tem como…? | ¿Se puede…? | Muy brasileño para pedir algo con cortesía. | Tem como pagar em dólar? | ¿Se puede pagar en dólares?
+C Crédito ou débito? | ¿Crédito o débito? | Lo que te preguntan siempre al pagar con tarjeta. | Crédito ou débito? — Crédito, à vista. | ¿Crédito o débito? —Crédito, una sola cuota.
+S A Ana precisa sacar dinheiro. | Ana necesita sacar dinero.
+S Ela vai a um caixa eletrônico no shopping. | Va a un cajero en el centro comercial.
+S Depois, numa loja: | Después, en una tienda:
+S — Tem como pagar no cartão? | —¿Se puede pagar con tarjeta?
+S — Tem! Crédito ou débito? | —¡Sí! ¿Crédito o débito?
+S — Crédito. Cobra taxa? | —Crédito. ¿Cobra comisión?
+S — Não, e à vista tem dez por cento de desconto. | —No, y de contado hay diez por ciento de descuento.
+
+== 2027-01-13 | Tá sem sinal
+W carregador | karregadór | cargador | Esqueci o carregador. | Olvidé el cargador.
+W bateria | bateria | batería | Tô sem bateria! | ¡No tengo batería!
+W sinal | sináu | señal | Aqui não tem sinal. | Aquí no hay señal.
+W internet | interneschi | internet | A internet caiu. | Se cayó el internet.
+W aplicativo | aplikatchívu | aplicación, app | Baixa o aplicativo. | Descarga la app.
+W baixar | baishár | descargar; bajar | Baixei o mapa. | Descargué el mapa.
+W foto | fótu | foto | Tira uma foto? | ¿Me tomas una foto?
+W vídeo | vídiu | video | Manda o vídeo! | ¡Manda el video!
+W tela | téla | pantalla | A tela quebrou. | Se rompió la pantalla.
+W chip | chípi | SIM card | Comprei um chip. | Compré una SIM.
+W endereço | enderésu | dirección | Qual é o endereço? | ¿Cuál es la dirección?
+W perfil | perfíu | perfil | Me segue no perfil. | Sígueme en el perfil.
+W carregar | karregár | cargar | Posso carregar aqui? | ¿Puedo cargar aquí?
+W desligar | dezligár | apagar, colgar | Desliga a luz. | Apaga la luz.
+W tirar | chirár | quitar, sacar; tomar (foto) | Tira o sapato. | Quítate los zapatos.
+C Tá sem sinal | No hay señal | Para cuando el celular no conecta. | Não consigo ligar, tá sem sinal. | No puedo llamar, no hay señal.
+C Me passa seu WhatsApp? | ¿Me pasas tu WhatsApp? | Así se piden los datos en Brasil, todo el mundo usa WhatsApp. | Adorei te conhecer! Me passa seu WhatsApp? | ¡Me encantó conocerte! ¿Me pasas tu WhatsApp?
+S No primeiro dia, a Ana compra um chip. | El primer día, Ana compra una SIM.
+S — Tem internet boa aqui? | —¿Hay buen internet aquí?
+S — Tem, mas no metrô às vezes fica sem sinal. | —Sí, pero en el metro a veces no hay señal.
+S À noite, a bateria acaba. | En la noche, se acaba la batería.
+S — Posso carregar meu celular aqui? | —¿Puedo cargar mi celular aquí?
+S — Pode! O carregador tá ali. | —¡Sí! El cargador está allí.
+
+== 2027-01-14 | Tô passando mal
+W farmácia | farmásia | farmacia | Tem uma farmácia perto? | ¿Hay una farmacia cerca?
+W febre | fébri | fiebre | Tô com febre. | Tengo fiebre.
+W gripe | grípi | gripa | Peguei uma gripe. | Me dio gripa.
+W estômago | estômagu | estómago | Dor de estômago. | Dolor de estómago.
+W alergia | alerjía | alergia | Tenho alergia. | Tengo alergia.
+W protetor solar | protetór solár | bloqueador solar | Passa protetor solar! | ¡Ponte bloqueador!
+W mosquito | moskítu | zancudo | Muito mosquito! | ¡Mucho zancudo!
+W repelente | repelénchi | repelente | Tem repelente? | ¿Tienes repelente?
+W curativo | kurachívu | curita | Preciso de um curativo. | Necesito una curita.
+W comprimido | komprimídu | pastilla | Um comprimido a cada oito horas. | Una pastilla cada ocho horas.
+W receita | reséita | receta | Precisa de receita? | ¿Se necesita receta?
+W enjoo | enyôu | mareo, náuseas | Tô com enjoo. | Estoy mareada.
+W ressaca | ressáka | guayabo, resaca | Que ressaca! | ¡Qué guayabo!
+W garganta | gargánta | garganta | Dor de garganta. | Dolor de garganta.
+W doente | doénchi | enfermo, enferma | Tô doente. | Estoy enferma.
+C Tô passando mal | Me siento mal | Para decir que te sientes enferma. | Desculpa, tô passando mal. | Perdón, me siento mal.
+C Melhoras! | ¡Que te mejores! | Lo que se le dice a alguien enfermo. | Você tá gripada? Melhoras! | ¿Tienes gripa? ¡Que te mejores!
+S O Juan acorda com ressaca e dor de estômago. | Juan se despierta con guayabo y dolor de estómago.
+S A Ana vai à farmácia com ele. | Ana va a la farmacia con él.
+S — Bom dia! Meu amigo tá passando mal. | —¡Buenos días! Mi amigo se siente mal.
+S — Tem febre? | —¿Tiene fiebre?
+S — Não, só enjoo e dor de estômago. | —No, solo náuseas y dolor de estómago.
+S — Toma esse comprimido e muita água. Melhoras! | —Tómese esta pastilla y mucha agua. ¡Que se mejore!
+
+== 2027-01-15 | Tô atrasada!
+W voo | vôu | vuelo | Meu voo é às seis. | Mi vuelo es a las seis.
+W portão | portãu | puerta (de embarque) | Portão doze. | Puerta doce.
+W bagagem | bagáyein | equipaje | Minha bagagem não chegou. | Mi equipaje no llegó.
+W atrasado, atrasada | atrazádu, atrazáda | atrasado, atrasada | O voo tá atrasado. | El vuelo está atrasado.
+W cancelado, cancelada | kanseládu | cancelado | Foi cancelado. | Lo cancelaron.
+W horário | orariu | horario, hora | Qual é o horário? | ¿A qué hora es?
+W passagem | pasáyein | pasaje, tiquete | Comprei a passagem. | Compré el tiquete.
+W motorista | motorísta | conductor | O motorista chegou. | Llegó el conductor.
+W corrida | korrída | carrera, viaje (taxi/Uber) | A corrida foi barata. | El viaje salió barato.
+W trânsito | tránzitu | tráfico | Muito trânsito! | ¡Mucho tráfico!
+W pedágio | pedáyiu | peaje | Tem pedágio na estrada. | Hay peaje en la carretera.
+W gasolina | gazolína | gasolina | Precisa de gasolina. | Necesita gasolina.
+W estacionamento | estasionaméntu | parqueadero | Tem estacionamento? | ¿Hay parqueadero?
+W multa | múlta | multa | Uma multa! | ¡Una multa!
+W posto | póstu | estación de gasolina | Para no posto. | Para en la bomba.
+C Tô atrasada! | ¡Voy tarde! | Para cuando vas tarde; él dice "atrasado". | Desculpa, tô atrasada! Chego em dez minutos. | ¡Perdón, voy tarde! Llego en diez minutos.
+C Tá tudo bem | Todo está bien | Para tranquilizar o responder si estás bien. | Você tá bem? — Tá tudo bem, obrigada. | ¿Estás bien? —Todo bien, gracias.
+S Dia 31 de janeiro, os amigos pegam o carro alugado. | El 31 de enero, los amigos recogen el carro alquilado.
+S Tem muito trânsito em São Paulo. | Hay mucho tráfico en São Paulo.
+S Na estrada, eles param no posto. | En la carretera, paran en la bomba.
+S — Completa, por favor. Aceita cartão? | —Lleno, por favor. ¿Acepta tarjeta?
+S Depois, pagam o pedágio. | Después, pagan el peaje.
+S A Ana manda mensagem pra Bia: — Tô atrasada, mas tá tudo bem! | Ana le escribe a Bia: —Voy tarde, ¡pero todo está bien!
+
+== 2027-01-16 | Que saco!
+W caramba | karámba | caramba, wow | Caramba, que lindo! | ¡Wow, qué lindo!
+W eita | éita | uy, ay (sorpresa) | Eita, choveu! | ¡Uy, llovió!
+W massa | mása | bacano (informal) | Que massa! | ¡Qué bacano!
+W top | tópi | lo máximo | Foi top! | ¡Fue lo máximo!
+W maneiro, maneira | manéiru, manéira | bacano (carioca) | Muito maneiro! | ¡Muy bacano!
+W bacana | bakána | chévere, bacano | Que bacana! | ¡Qué chévere!
+W incrível | inkrívéu | increíble | Uma vista incrível. | Una vista increíble.
+W maravilhoso, maravilhosa | maraviliósu, maraviliósa | maravilloso, maravillosa | Um dia maravilhoso. | Un día maravilloso.
+W péssimo, péssima | pésimu, pésima | pésimo, pésima | O serviço foi péssimo. | El servicio fue pésimo.
+W horrível | orrívéu | horrible | Que horrível! | ¡Qué horrible!
+W estranho, estranha | estráñu, estráña | extraño, extraña | Que estranho. | Qué raro.
+W esquisito, esquisita | eskizítu, eskizíta | raro ⚠ (no es exquisito) | Esse gosto é esquisito. | Este sabor es raro.
+W lindo, linda | líndu, línda | lindo, linda | Que dia lindo! | ¡Qué día tan lindo!
+W perfeito, perfeita | perféitu, perféita | perfecto, perfecta | Perfeito! | ¡Perfecto!
+W sossegado, sossegada | sosegádu, sosegáda | tranquilo, relajado | Um lugar sossegado. | Un lugar tranquilo.
+C Que saco! | ¡Qué jartera! / ¡Qué fastidio! | Para quejarte de algo molesto (informal). | Chovendo de novo? Que saco! | ¿Lloviendo otra vez? ¡Qué jartera!
+C Tá de boa | Todo tranquilo | Para decir que no hay problema o que estás relajada. | Você se importa? — Não, tá de boa. | ¿Te molesta? —No, todo tranquilo.
+S Um dia no Rio, cheio de emoções. | Un día en Rio, lleno de emociones.
+S De manhã, a vista do Pão de Açúcar: — Caramba, que incrível! | En la mañana, la vista del Pan de Azúcar: —¡Wow, qué increíble!
+S No almoço, o serviço é péssimo: — Que saco! | En el almuerzo, el servicio es pésimo: —¡Qué jartera!
+S À tarde, a praia tá sossegada: — Perfeito! | En la tarde, la playa está tranquila: —¡Perfecto!
+S À noite, um samba na Lapa: — Que massa! | En la noche, una samba en Lapa: —¡Qué bacano!
+S — Hoje foi top! | —¡Hoy fue lo máximo!
+
+== 2027-01-17 | Morri de rir!
+W começar | komesár | empezar | Vai começar! | ¡Va a empezar!
+W acabar | akabár | terminar, acabar | Acabou a festa. | Se acabó la fiesta.
+W continuar | kontinuár | seguir, continuar | Continua reto. | Sigue derecho.
+W parar | parár | parar | Para aqui, por favor. | Pare aquí, por favor.
+W usar | uzár | usar | Posso usar? | ¿Puedo usar?
+W colocar | kolokár | poner | Coloca aqui. | Ponlo aquí.
+W levantar | levantár | levantarse; levantar | Levanta, bora! | ¡Levántate, vamos!
+W acordar | akordár | despertarse ⚠ | Acordei tarde. | Me desperté tarde.
+W dormir | dormír | dormir | Dormi bem. | Dormí bien.
+W correr | korrér | correr | Corre! | ¡Corre!
+W cair | kaír | caer | Quase caí! | ¡Casi me caigo!
+W rir | rir | reír | Ri muito. | Me reí mucho.
+W chorar | chorár | llorar | Chorei de emoção. | Lloré de la emoción.
+W morrer | morrér | morir | Morri de calor. | Me morí del calor.
+W deitar | deitár | acostarse | Vou deitar cedo. | Me voy a acostar temprano.
+C Morri de rir! | ¡Me morí de la risa! | Para algo muy chistoso. | Esse vídeo? Morri de rir! | ¿Ese video? ¡Me morí de la risa!
+C Acordei cedo | Me desperté temprano | "Acordar" es despertar, no recordar. | Hoje acordei cedo pra ver o sol. | Hoy me desperté temprano para ver el sol.
+S No domingo, a Ana acorda cedo. | El domingo, Ana se despierta temprano.
+S Ela corre na orla de Copacabana. | Corre por el malecón de Copacabana.
+S Quase cai numa onda e morre de rir. | Casi se cae en una ola y se muere de la risa.
+S Depois, para num quiosque e toma uma água de coco. | Después, para en un quiosco y se toma un agua de coco.
+S — Bia, acordei cedo e fiquei tão feliz! | —¡Bia, me desperté temprano y me puse tan feliz!
+S — Que bom! Continua assim! | —¡Qué bien! ¡Sigue así!

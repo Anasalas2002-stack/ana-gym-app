@@ -1,0 +1,145 @@
+== 2026-12-21 | Onde fica?
+W rua | rúa | calle | Qual é o nome da rua? | ¿Cómo se llama la calle?
+W cidade | sidáyi | ciudad | São Paulo é uma cidade enorme. | São Paulo es una ciudad enorme.
+W bairro | báirru | barrio | Que bairro bonito! | ¡Qué barrio tan bonito!
+W centro | séntru | centro | Vou pro centro. | Voy al centro.
+W perto | pértu | cerca | É perto daqui. | Es cerca de aquí.
+W longe | lónyi | lejos | É muito longe? | ¿Es muy lejos?
+W direita | yiréita | derecha | Vira à direita. | Gira a la derecha.
+W esquerda | eskérda | izquierda | Fica à esquerda. | Queda a la izquierda.
+W reto, direto | rétu, yirétu | derecho, recto | Segue reto. | Sigue derecho.
+W esquina | eskína | esquina | Na próxima esquina. | En la próxima esquina.
+W frente | frénchi | frente | Em frente ao hotel. | Frente al hotel.
+W atrás | atrás | detrás | Atrás da igreja. | Detrás de la iglesia.
+W lado | ládu | lado | Do lado do mercado. | Al lado del mercado.
+W entre | éntri | entre | Entre a praça e o banco. | Entre la plaza y el banco.
+W dentro, fora | déntru, fóra | dentro, fuera | Tá lá fora. | Está afuera.
+C Onde fica…? | ¿Dónde queda…? | La pregunta para ubicar cualquier lugar. | Com licença, onde fica o metrô? | Disculpe, ¿dónde queda el metro?
+C É longe? | ¿Es lejos? | Para saber si caminas o pides un Uber. | É longe daqui? | ¿Es lejos de aquí?
+S A Ana está na Avenida Paulista. | Ana está en la Avenida Paulista.
+S Ela quer ir ao MASP, um museu famoso. | Quiere ir al MASP, un museo famoso.
+S — Com licença, onde fica o MASP? | —Disculpe, ¿dónde queda el MASP?
+S — É perto! Segue reto e na segunda esquina vira à esquerda. | —¡Es cerca! Siga derecho y en la segunda esquina gire a la izquierda.
+S — É longe? | —¿Es lejos?
+S — Não, cinco minutos. Fica em frente ao parque. | —No, cinco minutos. Queda frente al parque.
+S — Valeu! | —¡Gracias!
+
+== 2026-12-22 | De metrô
+W metrô | metrô | metro | Vou de metrô. | Voy en metro.
+W ônibus | ônibus | bus | O ônibus tá atrasado. | El bus está atrasado.
+W carro | cárru | carro | Vamos de carro. | Vamos en carro.
+W estação | estasãu | estación | Qual estação? | ¿Qué estación?
+W ponto | póntu | parada; punto | O ponto de ônibus. | La parada del bus.
+W aeroporto | aeropórtu | aeropuerto | Vou pro aeroporto. | Voy al aeropuerto.
+W mapa | mápa | mapa | Olha no mapa. | Mira en el mapa.
+W caminho | kamíñu | camino | É o caminho certo? | ¿Es el camino correcto?
+W a pé | a pé | a pie | Vou a pé. | Voy a pie.
+W andar | andár | caminar; piso ⚠ | Gosto de andar. | Me gusta caminar.
+W pegar | pegár | coger, tomar (transporte) | Vou pegar o metrô. | Voy a tomar el metro.
+W descer | desér | bajar(se) | Desço na próxima. | Me bajo en la próxima.
+W subir | subír | subir | Sobe no segundo andar. | Sube al segundo piso.
+W entrar | entrár | entrar | Pode entrar. | Puede entrar.
+W voltar | voltár | volver | Volto já! | ¡Ya vuelvo!
+C Dá pra ir a pé? | ¿Se puede ir a pie? | "Dá pra…" = "se puede…"; sirve para todo. | Dá pra ir a pé até a praia? | ¿Se puede ir a pie hasta la playa?
+C Vira à direita / à esquerda | Gira a la derecha / izquierda | Lo que vas a oír al pedir indicaciones. | Na esquina, vira à direita. | En la esquina, gira a la derecha.
+S A Ana vai do centro para a Vila Madalena. | Ana va del centro a Vila Madalena.
+S — Dá pra ir a pé? | —¿Se puede ir a pie?
+S — Não, é longe. Pega o metrô, linha verde. | —No, es lejos. Toma el metro, línea verde.
+S Ela entra na estação e olha o mapa. | Entra a la estación y mira el mapa.
+S Ela desce na estação certa. | Se baja en la estación correcta.
+S Depois, ela anda dez minutos e chega. | Después, camina diez minutos y llega.
+S À noite, ela volta de Uber. | En la noche, vuelve en Uber.
+
+== 2026-12-23 | No hostel
+W quarto | kuártu | cuarto, habitación ⚠ | Meu quarto é o doze. | Mi cuarto es el doce.
+W chave | chávi | llave | Esqueci a chave! | ¡Olvidé la llave!
+W banheiro | bañéiru | baño | Onde fica o banheiro? | ¿Dónde queda el baño?
+W chuveiro | chuvéiru | ducha | O chuveiro não esquenta. | La ducha no calienta.
+W toalha | toália | toalla | Tem toalha? | ¿Hay toalla?
+W cama | káma | cama | A cama é confortável. | La cama es cómoda.
+W porta | pórta | puerta | Fecha a porta. | Cierra la puerta.
+W janela | yanéla | ventana | Abre a janela. | Abre la ventana.
+W mala | mála | maleta | Minha mala é azul. | Mi maleta es azul.
+W documento | dokuméntu | documento | Seu documento, por favor. | Su documento, por favor.
+W passaporte | pasapórchi | pasaporte | Aqui está meu passaporte. | Aquí está mi pasaporte.
+W reserva | rezérva | reserva | Tenho uma reserva. | Tengo una reserva.
+W recepção | resepsãu | recepción | Pergunta na recepção. | Pregunta en la recepción.
+W senha | séña | contraseña, clave | A senha do wi-fi. | La clave del wifi.
+W hostel | róstel | hostal | O hostel é bem localizado. | El hostal está bien ubicado.
+C Tenho uma reserva | Tengo una reserva | Lo primero al hacer check-in; sigue con tu nombre. | Oi! Tenho uma reserva no nome de Ana Salas. | ¡Hola! Tengo una reserva a nombre de Ana Salas.
+C Qual é a senha do wi-fi? | ¿Cuál es la clave del wifi? | Pregunta obligatoria en hostales y cafés. | Moço, qual é a senha do wi-fi? | Señor, ¿cuál es la clave del wifi?
+S A Ana chega ao hostel em São Paulo. | Ana llega al hostal en São Paulo.
+S — Boa tarde! Tenho uma reserva. | —¡Buenas tardes! Tengo una reserva.
+S — Seu passaporte, por favor. | —Su pasaporte, por favor.
+S — Aqui está. E qual é a senha do wi-fi? | —Aquí está. ¿Y cuál es la clave del wifi?
+S — Tá na chave do quarto. Quarto doze, segundo andar. | —Está en la llave del cuarto. Cuarto doce, segundo piso.
+S — Tem toalha no quarto? | —¿Hay toalla en el cuarto?
+S — Tem, sim. O banheiro fica do lado. | —Sí. El baño queda al lado.
+
+== 2026-12-24 | Feliz Natal!
+W Natal | natáu | Navidad | Feliz Natal! | ¡Feliz Navidad!
+W festa | fésta | fiesta | A festa é hoje. | La fiesta es hoy.
+W feliz | felís | feliz | Estou muito feliz. | Estoy muy feliz.
+W ceia | séia | cena (de Navidad) | A ceia é à meia-noite. | La cena es a medianoche.
+W junto, junta | yúntu, yúnta | juntos, juntas | Vamos juntos! | ¡Vamos juntos!
+W abraço | abrásu | abrazo | Um abraço! | ¡Un abrazo!
+W beijo | béiyu | beso | Beijos, Bia! | ¡Besos, Bia!
+W alegria | alegría | alegría | Que alegria! | ¡Qué alegría!
+C Feliz Natal! | ¡Feliz Navidad! | El saludo de hoy. | Feliz Natal pra você e sua família! | ¡Feliz Navidad para ti y tu familia!
+C Boas festas! | ¡Felices fiestas! | Sirve para toda la temporada, hasta Año Nuevo. | Boas festas, gente! | ¡Felices fiestas, gente!
+S Hoje é véspera de Natal. | Hoy es Nochebuena.
+S A Ana está com a família em Bogotá. | Ana está con su familia en Bogotá.
+S Ela manda uma mensagem pra Bia. | Le manda un mensaje a Bia.
+S — Feliz Natal, Bia! Um abraço! | —¡Feliz Navidad, Bia! ¡Un abrazo!
+S — Feliz Natal, Ana! Boas festas! Beijos! | —¡Feliz Navidad, Ana! ¡Felices fiestas! ¡Besos!
+
+== 2026-12-25 | Saúde!
+W comemorar | komemorár | celebrar | Vamos comemorar! | ¡Vamos a celebrar!
+W cantar | kantár | cantar | Ela canta muito bem. | Canta muy bien.
+W dançar | dansár | bailar | Vamos dançar? | ¿Bailamos?
+W música | múzika | música; canción | Que música é essa? | ¿Qué canción es esa?
+W tio, tia | chíu, chía | tío, tía | Minha tia mora aqui. | Mi tía vive aquí.
+W avô, avó | avô, avó | abuelo, abuela | Minha avó cozinha bem. | Mi abuela cocina bien.
+W brinde | bríndyi | brindis | Um brinde! | ¡Un brindis!
+W vinho | víñu | vino | Vinho tinto. | Vino tinto.
+C Saúde! | ¡Salud! | Para brindar… y cuando alguien estornuda. | Um brinde à família! Saúde! | ¡Un brindis por la familia! ¡Salud!
+C Bom apetite! | ¡Buen provecho! | Antes de comer. | A comida tá na mesa. Bom apetite! | La comida está en la mesa. ¡Buen provecho!
+S No Natal, a família da Ana come junto. | En Navidad, la familia de Ana come junta.
+S A avó cozinha e o tio traz o vinho. | La abuela cocina y el tío trae el vino.
+S — Bom apetite! | —¡Buen provecho!
+S Depois, todos cantam e dançam. | Después, todos cantan y bailan.
+S A Ana faz um brinde em português: — Saúde! | Ana hace un brindis en portugués: —¡Salud!
+
+== 2026-12-26 | Que calor!
+W sol | sóu | sol | Que sol! | ¡Qué sol!
+W chuva | chúva | lluvia | Vai ter chuva. | Va a llover.
+W calor | kalór | calor | Tá um calor! | ¡Qué calor hace!
+W tempo | témpu | tiempo; clima | Como tá o tempo? | ¿Cómo está el clima?
+W vento | véntu | viento | Tem muito vento. | Hace mucho viento.
+W céu | séu | cielo | O céu tá azul. | El cielo está azul.
+W mar | mar | mar | O mar tá calmo. | El mar está calmado.
+W praia | práia | playa | Bora pra praia! | ¡Vamos a la playa!
+C Que calor! | ¡Qué calor! | Lo vas a decir y oír todo el día en Rio en febrero. | Nossa, que calor! Vamos pro mar? | ¡Uy, qué calor! ¿Vamos al mar?
+C Vai chover? | ¿Va a llover? | Para planear el día; en verano llueve fuerte por la tarde. | Vai chover hoje à tarde? | ¿Va a llover hoy en la tarde?
+S Em fevereiro, o Rio tem muito calor. | En febrero, Rio hace mucho calor.
+S De manhã, o céu é azul e o sol é forte. | En la mañana, el cielo es azul y el sol es fuerte.
+S À tarde, às vezes vem uma chuva rápida. | En la tarde, a veces llega una lluvia rápida.
+S — Vai chover? | —¿Va a llover?
+S — Vai, mas depois volta o sol. Bora pra praia! | —Sí, pero después vuelve el sol. ¡Vamos a la playa!
+
+== 2026-12-27 | Tô cansada
+W cabeça | kabésa | cabeza | Dor de cabeça. | Dolor de cabeza.
+W dor | dor | dolor | Tenho dor nas pernas. | Me duelen las piernas.
+W corpo | kórpu | cuerpo | O corpo pede descanso. | El cuerpo pide descanso.
+W médico, médica | médiku, médika | médico, médica | Preciso de um médico. | Necesito un médico.
+W remédio | remédiu | medicina, remedio | Tem remédio pra dor? | ¿Hay algo para el dolor?
+W mão | mãu | mano | Lava as mãos. | Lávate las manos.
+W olho | óliu | ojo | Olhos verdes. | Ojos verdes.
+W cansado, cansada | kansádu, kansáda | cansado, cansada | Tô muito cansada. | Estoy muy cansada.
+C Tô cansada | Estoy cansada | "Tô" es "estou" en la calle: tô cansada, tô com fome, tô aqui. | Hoje não, tô cansada. | Hoy no, estoy cansada.
+C Tô com fome / com sede | Tengo hambre / sed | En portugués se "está con" hambre. | Tô com fome! Vamos comer? | ¡Tengo hambre! ¿Vamos a comer?
+S Depois das festas, a Ana tá cansada. | Después de las fiestas, Ana está cansada.
+S Ela tem dor de cabeça. | Tiene dolor de cabeza.
+S — Bia, hoje não dá. Tô cansada. | —Bia, hoy no puedo. Estoy cansada.
+S — Tudo bem! Toma água e descansa. | —¡Tranquila! Toma agua y descansa.
+S — E tô com fome também! | —¡Y también tengo hambre!

@@ -1,0 +1,17 @@
+[
+{"t":"-ão nasal","tip":"Di 'a' y deja salir el aire por la nariz, cerrando en una 'u' corta: nãu. No digas 'ao'.","w":["não","pão","mão","feijão","então","estação"],"f":"Não tem pão na estação."},
+{"t":"ã, am, an nasales","tip":"La vocal suena por la nariz y la 'm' o 'n' casi no se pronuncia: 'branco' es bráⁿku.","w":["amanhã","maçã","campo","branco","canta","irmã"],"f":"Amanhã a irmã canta no campo."},
+{"t":"em, ens, õe","tip":"El final -em suena como 'ein' nasal: bem = bein, também = tanbéin.","w":["bem","também","sem","trem","põe","lições"],"f":"Também vem bem sem trem."},
+{"t":"lh","tip":"Como la 'll' de 'llama' pronunciada 'li' muy suave: trabalho = trabáliu.","w":["olha","trabalho","mulher","filha","toalha","melhor"],"f":"A mulher olha o trabalho da filha."},
+{"t":"nh","tip":"Es igual a la 'ñ' del español: vinho = víñu.","w":["vinho","banheiro","sozinho","caminho","senha","cozinha"],"f":"Sozinho no caminho da cozinha."},
+{"t":"de, di como 'yi'","tip":"En Brasil 'de' y 'di' suenan como 'yi' (o 'dyi'): cidade = sidáyi, dia = yía.","w":["cidade","dia","verdade","saudade","tarde","onde"],"f":"Que saudade da cidade de dia!"},
+{"t":"te, ti como 'chi'","tip":"'te' al final y 'ti' suenan 'chi': noite = nóichi, tia = chía.","w":["noite","leite","quente","gente","tia","sorte"],"f":"A gente toma leite quente à noite."},
+{"t":"-e final = i, -o final = u","tip":"Al final de palabra la 'e' se vuelve 'i' y la 'o' se vuelve 'u': nome = nómi, obrigado = obrigádu.","w":["nome","sete","pequeno","obrigado","centro","tempo"],"f":"Obrigado pelo tempo, Pedro."},
+{"t":"r inicial y rr como 'j' suave","tip":"Al inicio de palabra y con 'rr' suena como una 'j' suave, casi una 'h' aspirada: Rio = Jíu, carro = káju.","w":["Rio","rua","carro","morro","rápido","garrafa"],"f":"O carro no Rio é rápido."},
+{"t":"r suave entre vocales y r final","tip":"Entre vocales es como la 'r' de 'caro' en español. Al final de palabra se suaviza mucho: falar = falá(r).","w":["caro","para","hora","amor","mar","falar"],"f":"Falar de amor no mar."},
+{"t":"s final carioca como 'sh'","tip":"En Rio la 's' al final de sílaba suena 'sh': mais = maish, festa = féshta. En São Paulo es 's' normal.","w":["mais","dois","três","festa","mesmo","Copacabana"],"f":"Mais três festas em Copacabana."},
+{"t":"l final como 'u'","tip":"La 'l' al final de sílaba suena como 'u': Brasil = Brazíu, legal = legáu.","w":["Brasil","legal","Natal","sol","mil","hotel"],"f":"O sol do Brasil é legal."},
+{"t":"é abierta vs ê cerrada","tip":"La tilde aguda (é, ó) abre la boca; el circunflejo (ê, ô) la cierra. avó (abuela) ≠ avô (abuelo).","w":["avó","avô","café","você","pé","mês"],"f":"Meu avô e minha avó tomam café."},
+{"t":"ch y x como 'sh'","tip":"La 'ch' no es como en español: suena 'sh'. La 'x' casi siempre también: peixe = péishi.","w":["chave","chuva","chinelo","peixe","baixo","caixa"],"f":"A chave tá na caixa do chinelo."},
+{"t":"s entre vocales y z = 'z' zumbada","tip":"Entre vocales la 's' vibra como una 'z' zumbada (como abeja): casa = kaza, coisa = kóiza.","w":["casa","mesa","zero","rosa","coisa","fazer"],"f":"A coisa tá na mesa da casa."}
+]

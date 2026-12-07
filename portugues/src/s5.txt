@@ -1,0 +1,179 @@
+== 2027-01-04 | Acho que…
+W jeito | yéitu | manera, forma | Do meu jeito. | A mi manera.
+W parte | párchi | parte | A melhor parte. | La mejor parte.
+W tipo | chípu | tipo; como (muletilla) | Tipo, eu não sei. | O sea, no sé.
+W forma | fórma | forma | De qualquer forma. | De cualquier forma.
+W ideia | idéia | idea | Boa ideia! | ¡Buena idea!
+W problema | problêma | problema | Sem problema. | No hay problema.
+W caso | kázu | caso | Em caso de chuva. | En caso de lluvia.
+W razão | razãu | razón | Você tem razão. | Tienes razón.
+W verdade | verdáyi | verdad | É verdade! | ¡Es verdad!
+W exemplo | ezémplu | ejemplo | Por exemplo. | Por ejemplo.
+W assunto | asúntu | tema, asunto | Mudando de assunto… | Cambiando de tema…
+W história | istória | historia | Que história! | ¡Qué historia!
+W notícia | notísia | noticia | Boa notícia! | ¡Buena noticia!
+W resto | réstu | resto | O resto é fácil. | Lo demás es fácil.
+W mudança | mudánsa | cambio; mudanza | Uma grande mudança. | Un gran cambio.
+C Acho que… | Creo que… | La forma más común de opinar en Brasil (no "creio que"). | Acho que vai chover. | Creo que va a llover.
+C Na verdade… | En realidad… | Para corregir o matizar algo con suavidad. | Na verdade, eu prefiro praia. | En realidad, prefiero la playa.
+S A Ana e os amigos planejam a viagem. | Ana y sus amigos planean el viaje.
+S — Acho que a gente precisa de um carro em São Paulo. | —Creo que necesitamos un carro en São Paulo.
+S — Boa ideia! Mas o trânsito lá é um problema. | —¡Buena idea! Pero allá el tráfico es un problema.
+S — Na verdade, é só por três dias. | —En realidad, es solo por tres días.
+S — Você tem razão. Tipo, pra ir à praia. | —Tienes razón. O sea, para ir a la playa.
+S — Exato! O resto a gente faz de metrô. | —¡Exacto! Lo demás lo hacemos en metro.
+
+== 2027-01-05 | Eu trabalho com…
+W empresa | empréza | empresa | Tenho uma empresa. | Tengo una empresa.
+W cliente | kliénchi | cliente | Um cliente novo. | Un cliente nuevo.
+W reunião | reuniãu | reunión | Tenho reunião às nove. | Tengo reunión a las nueve.
+W projeto | proyétu | proyecto | Um projeto grande. | Un proyecto grande.
+W chefe | chéfi | jefe | Meu chefe é legal. | Mi jefe es bacano.
+W escritório | eskritóriu | oficina ⚠ (oficina = taller) | Trabalho no escritório. | Trabajo en la oficina.
+W equipe | ekípi | equipo (de trabajo) | Nossa equipe é pequena. | Nuestro equipo es pequeño.
+W negócio | negósiu | negocio | Meu negócio de joias. | Mi negocio de joyas.
+W marca | márka | marca | Minha marca se chama Amaná. | Mi marca se llama Amaná.
+W prazo | prázu | plazo | O prazo é sexta. | El plazo es el viernes.
+W computador | komputadór | computador | Meu computador é lento. | Mi computador es lento.
+W celular | selulár | celular | Cadê meu celular? | ¿Dónde está mi celular?
+W mensagem | mensáyein | mensaje | Te mando uma mensagem. | Te mando un mensaje.
+W ligar | ligár | llamar (por teléfono); encender | Te ligo depois. | Te llamo después.
+W mandar | mandár | enviar, mandar | Me manda o endereço? | ¿Me mandas la dirección?
+C Eu trabalho com… | Trabajo en… / con… | Así se dice en Brasil a qué te dedicas. | Eu trabalho com design e joias. | Trabajo en diseño y joyería.
+C Tô pensando em… | Estoy pensando en… | Para contar planes que aún no son seguros. | Tô pensando em ir pra Salvador. | Estoy pensando en ir a Salvador.
+S No hostel, um rapaz pergunta pra Ana: | En el hostal, un muchacho le pregunta a Ana:
+S — E você, trabalha com o quê? | —¿Y tú a qué te dedicas?
+S — Eu trabalho com design. Tenho uma marca de joias de prata. | —Trabajo en diseño. Tengo una marca de joyas de plata.
+S — Que legal! É sua empresa? | —¡Qué bacano! ¿Es tu empresa?
+S — É! E também faço projetos pra clientes. | —¡Sí! Y también hago proyectos para clientes.
+S — Tô pensando em criar uma marca também. | —Estoy pensando en crear una marca también.
+S — Me manda uma mensagem, a gente conversa! | —¡Mándame un mensaje y hablamos!
+
+== 2027-01-06 | Que lindo!
+W arte | árchi | arte | Gosto muito de arte. | Me gusta mucho el arte.
+W artesanato | artezanátu | artesanía | Feira de artesanato. | Feria de artesanía.
+W prata | práta | plata (metal) ⚠ | Um anel de prata. | Un anillo de plata.
+W joia | yóia | joya | Joias feitas à mão. | Joyas hechas a mano.
+W feito à mão | féitu a mãu | hecho a mano | Tudo feito à mão. | Todo hecho a mano.
+W desenho | dezéñu | dibujo; diseño | Um desenho lindo. | Un dibujo lindo.
+W museu | muzéu | museo | O museu é gratuito. | El museo es gratis.
+W exposição | esposisãu | exposición | Uma exposição nova. | Una exposición nueva.
+W artista | archísta | artista | Ela é artista. | Ella es artista.
+W cultura | kultúra | cultura | A cultura brasileira. | La cultura brasileña.
+W tradição | tradisãu | tradición | Uma tradição antiga. | Una tradición antigua.
+W criar | criár | crear | Gosto de criar. | Me gusta crear.
+W pintura | pintúra | pintura | Uma pintura famosa. | Una pintura famosa.
+W obra | óbra | obra | Essa obra é incrível. | Esta obra es increíble.
+W estilo | estílu | estilo | Que estilo! | ¡Qué estilo!
+C Que lindo! | ¡Qué lindo! | Elogio para objetos, lugares y personas; los brasileños lo dicen mucho. | Esse colar é seu? Que lindo! | ¿Este collar es tuyo? ¡Qué lindo!
+C Do que você mais gosta? | ¿Qué es lo que más te gusta? | Para profundizar una conversación sobre gustos. | Do que você mais gosta no Brasil? | ¿Qué es lo que más te gusta de Brasil?
+S A Ana visita uma feira de artesanato no Rio. | Ana visita una feria de artesanía en Rio.
+S Tem joias, pinturas e desenhos feitos à mão. | Hay joyas, pinturas y dibujos hechos a mano.
+S — Que lindo! É prata? | —¡Qué lindo! ¿Es plata?
+S — É, sim. Eu mesma faço. Você é artista? | —Sí. Lo hago yo misma. ¿Eres artista?
+S — Também trabalho com joias, na Colômbia. | —También trabajo con joyas, en Colombia.
+S — Que legal! Do que você mais gosta na arte brasileira? | —¡Qué bacano! ¿Qué es lo que más te gusta del arte brasileño?
+S — Das cores! E da tradição do feito à mão. | —¡Los colores! Y la tradición de lo hecho a mano.
+
+== 2027-01-07 | Com certeza!
+W talvez | tauvés | quizás | Talvez amanhã. | Quizás mañana.
+W realmente | realménchi | realmente | Realmente bonito. | Realmente bonito.
+W principalmente | prinsipauménchi | sobre todo | Principalmente à noite. | Sobre todo en la noche.
+W por isso | por ísu | por eso | Por isso eu estudo. | Por eso estudio.
+W além disso | alein yísu | además | Além disso, é barato. | Además, es barato.
+W enfim | enfín | en fin | Enfim, foi ótimo. | En fin, fue genial.
+W aliás | aliás | por cierto | Aliás, você vem? | Por cierto, ¿vienes?
+W apenas | apénas | solo, apenas | Apenas dois dias. | Solo dos días.
+W bastante | bastánchi | bastante | Gostei bastante. | Me gustó bastante.
+W demais | yemáis | demasiado; buenísimo | Isso é bom demais! | ¡Esto es buenísimo!
+W tão | tãu | tan | Tão bonito! | ¡Tan bonito!
+W tanto | tántu | tanto | Comi tanto! | ¡Comí tanto!
+W depende | depénde | depende | Depende do dia. | Depende del día.
+W exatamente | ezatamenchi | exactamente | Exatamente isso. | Exactamente eso.
+W concordar | konkordár | estar de acuerdo | Concordo com você. | Estoy de acuerdo contigo.
+C Com certeza! | ¡Por supuesto! / ¡Seguro! | Para afirmar con entusiasmo. | Você vem pro bloco? — Com certeza! | ¿Vienes al bloco? —¡Por supuesto!
+C Pra mim… | Para mí… | Para dar tu opinión. | Pra mim, o Rio é a cidade mais linda. | Para mí, Rio es la ciudad más linda.
+S Os amigos discutem: Rio ou São Paulo? | Los amigos discuten: ¿Rio o São Paulo?
+S — Pra mim, o Rio é bom demais, principalmente pela praia. | —Para mí, Rio es buenísimo, sobre todo por la playa.
+S — Concordo! Além disso, o Carnaval é lá. | —¡De acuerdo! Además, el Carnaval es allá.
+S — Talvez, mas São Paulo tem tanta comida boa! | —Quizás, pero ¡São Paulo tiene tanta comida buena!
+S — Depende do que você gosta. | —Depende de lo que te guste.
+S — Enfim, a gente vai pras duas! | —En fin, ¡vamos a las dos!
+S — Com certeza! | —¡Por supuesto!
+
+== 2027-01-08 | Como foi?
+W foi | fói | fue (ir y ser) | Foi incrível. | Fue increíble.
+W fui | fúi | fui | Fui à praia. | Fui a la playa.
+W fiz | fis | hice | Fiz um curso. | Hice un curso.
+W fez | fes | hizo | O que você fez? | ¿Qué hiciste?
+W tive | chívi | tuve | Tive um dia longo. | Tuve un día largo.
+W teve | tévi | tuvo; hubo | Teve festa ontem. | Ayer hubo fiesta.
+W vi | vi | vi | Vi o show. | Vi el concierto.
+W viu | víu | vio, viste | Você viu? | ¿Viste?
+W disse | yísi | dije, dijo | Ela disse que vem. | Dijo que viene.
+W falei | faléi | hablé | Falei com ela. | Hablé con ella.
+W comecei | komeséi | empecé | Comecei em dezembro. | Empecé en diciembre.
+W acabei | akabéi | terminé; acabo de | Acabei de chegar. | Acabo de llegar.
+W consegui | konsegí | logré, pude | Não consegui dormir. | No pude dormir.
+W gostei | gostéi | me gustó | Gostei muito! | ¡Me gustó mucho!
+W adorei | adoréi | me encantó | Adorei a cidade! | ¡Me encantó la ciudad!
+C Como foi? | ¿Cómo te fue? / ¿Cómo estuvo? | Para preguntar por un día, un viaje o una fiesta. | E aí, como foi a festa? | ¿Y qué, cómo estuvo la fiesta?
+C Foi incrível! | ¡Fue increíble! | Respuesta entusiasta; también "Foi demais!". | Como foi o show? — Foi incrível! | ¿Cómo estuvo el concierto? —¡Fue increíble!
+S A Ana imagina que já voltou da viagem. | Ana imagina que ya volvió del viaje.
+S — E aí, Ana, como foi o Brasil? | —¿Y qué, Ana, cómo te fue en Brasil?
+S — Foi incrível! Fui a São Paulo e ao Rio. | —¡Fue increíble! Fui a São Paulo y a Rio.
+S — O que você fez lá? | —¿Qué hiciste allá?
+S — Vi museus, comi muito e fui a vários blocos. | —Vi museos, comí mucho y fui a varios blocos.
+S — E o português? | —¿Y el portugués?
+S — Falei com todo mundo! Adorei! | —¡Hablé con todo el mundo! ¡Me encantó!
+
+== 2027-01-09 | Vale a pena!
+W prédio | prédiu | edificio | Um prédio antigo. | Un edificio antiguo.
+W avenida | avenída | avenida | A Avenida Paulista. | La Avenida Paulista.
+W parque | párki | parque | O Parque Ibirapuera. | El Parque Ibirapuera.
+W igreja | igréya | iglesia | Uma igreja linda. | Una iglesia linda.
+W praça | prása | plaza | Na praça central. | En la plaza central.
+W shopping | chópin | centro comercial | Vamos ao shopping? | ¿Vamos al centro comercial?
+W restaurante | restauránchi | restaurante | Um restaurante japonês. | Un restaurante japonés.
+W bar | bar | bar | Um bar na esquina. | Un bar en la esquina.
+W padaria | padaría | panadería | A padaria abre cedo. | La panadería abre temprano.
+W feira | féira | feria, mercado callejero | Feira de domingo. | Feria del domingo.
+W show | chou | concierto, show | Um show de samba. | Un concierto de samba.
+W balada | baláda | rumba, discoteca | Vamos pra balada? | ¿Vamos de rumba?
+W ingresso | ingrésu | entrada, boleta | Comprei os ingressos. | Compré las boletas.
+W fila | fíla | fila | A fila tá enorme! | ¡La fila está enorme!
+W entrada | entráda | entrada | A entrada é grátis. | La entrada es gratis.
+C Vale a pena! | ¡Vale la pena! | Para recomendar algo. | O museu vale a pena? — Vale muito a pena! | ¿El museo vale la pena? —¡Vale mucho la pena!
+C Tá lotado | Está lleno, a reventar | Para lugares llenos de gente, muy común en Carnaval. | O metrô tá lotado! | ¡El metro está lleno a reventar!
+S Domingo em São Paulo: a Avenida Paulista fecha para carros. | Domingo en São Paulo: la Avenida Paulista se cierra para carros.
+S Tem música, feira e muita gente andando. | Hay música, feria y mucha gente caminando.
+S — O MASP vale a pena? | —¿El MASP vale la pena?
+S — Vale! Mas a fila tá enorme hoje. | —¡Sí! Pero la fila está enorme hoy.
+S Depois, os amigos vão a um bar e à noite, à balada. | Después, los amigos van a un bar y en la noche, de rumba.
+S — Tá lotado, mas é muito legal! | —Está lleno, ¡pero es muy bacano!
+
+== 2027-01-10 | Tanto faz
+W algum, alguma | algún, algúma | algún, alguna | Alguma pergunta? | ¿Alguna pregunta?
+W alguém | alguéin | alguien | Alguém fala espanhol? | ¿Alguien habla español?
+W ninguém | ningéin | nadie | Ninguém sabe. | Nadie sabe.
+W cada | káda | cada | Cada dia mais. | Cada día más.
+W todos, todas | tódus, tódas | todos, todas | Todos juntos! | ¡Todos juntos!
+W qualquer | kuaukér | cualquier | Qualquer coisa, me liga. | Cualquier cosa, me llamas.
+W nenhum, nenhuma | neñún, neñúma | ningún, ninguna | Nenhum problema. | Ningún problema.
+W vários, várias | várius, várias | varios, varias | Várias vezes. | Varias veces.
+W próprio, própria | própriu, própria | propio, propia | Minha própria marca. | Mi propia marca.
+W sobre | sóbri | sobre, acerca de | Fala sobre o Rio. | Habla sobre Rio.
+W sem | sein | sin | Sem problema. | Sin problema.
+W contra | kóntra | contra | Contra o vento. | Contra el viento.
+W ao, à | au, a | al, a la | Vou ao Rio e à praia. | Voy a Rio y a la playa.
+W pelo, pela | pélu, péla | por el, por la | Pela rua. | Por la calle.
+W outra vez, de novo | óutra ves, yi nóvu | otra vez, de nuevo | Fala de novo? | ¿Lo dices de nuevo?
+C Tanto faz | Me da igual | Para cuando cualquier opción te sirve. | Praia ou piscina? Tanto faz! | ¿Playa o piscina? ¡Me da igual!
+C Não tem problema | No hay problema | Respuesta amable a una disculpa o un pedido. | Desculpa o atraso! — Não tem problema. | ¡Perdón por la demora! —No hay problema.
+S Sábado: conversa com a Bia. | Sábado: conversación con Bia.
+S — Ana, você quer ir a algum lugar especial no Rio? | —Ana, ¿quieres ir a algún lugar especial en Rio?
+S — Tanto faz! Quero conhecer tudo. | —¡Me da igual! Quiero conocer todo.
+S — Alguém do seu grupo fala português? | —¿Alguien de tu grupo habla portugués?
+S — Ninguém! Só eu, um pouco. | —¡Nadie! Solo yo, un poco.
+S — Então você é a guia! | —¡Entonces tú eres la guía!
+S — Sem problema! | —¡Sin problema!

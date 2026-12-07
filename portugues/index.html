@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Português">
+<meta name="theme-color" content="#121212">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Português para o Carnaval</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálida, festiva pero ordenada; una libreta de viaje que se usa cada mañana.
+   IDEA: el calçadão de Copacabana: ondas blancas y negras como franja que ordena la página.
+   PICTURE: el anillo de progreso del día sobre la franja de ondas, con el número del día grande.
+   COLOUR+TYPE: arena #f5efe4, tinta #141414, amarillo sol #ffc928, verde bandera #009c3b solo para "hecho". Unbounded + Outfit.
+   LAYOUT: una columna de 560px, tarjetas por paso de la sesión, navegación inferior fija. */
+:root{color-scheme:light dark;--bg:light-dark(#f5efe4,#121212);--card:light-dark(#fffdf8,#1d1c1a);--ink:light-dark(#141414,#f3eee5);--mute:light-dark(#6d665c,#a39c90);--line:light-dark(#e4dccd,#2e2c28);--sun:#ffc928;--ok:#009c3b;--warn:#d9480f;--sea:light-dark(#1557b0,#7fb2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom));overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:#141414;color:#f5efe4;padding:calc(18px + env(safe-area-inset-top)) 20px 0;position:relative}
+.top .k{font-size:13px;color:#cfc6b6}
+.top h1{font-size:clamp(26px,7vw,36px);margin:6px 0 4px}
+.top .sub{color:#e9e2d5;font-size:15px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;padding-bottom:18px}
+.ring{width:96px;height:96px}
+.waves{height:26px;display:block;width:100%;background:#141414}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+</style>
+<header class="top"><div class="wrap hero">
+  <div><div class="k" id="kicker">Português para o Carnaval</div><h1 id="htitle">Cargando…</h1><div class="sub" id="hsub"></div></div>
+  <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="#3a3833" stroke-width="10"/><circle id="ringv" cx="50" cy="50" r="42" fill="none" stroke="#ffc928" stroke-width="10" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="264" transform="rotate(-90 50 50)"/><text id="ringt" x="50" y="58" text-anchor="middle" fill="#f5efe4" font-family="Unbounded" font-size="22" font-weight="700">0/7</text></svg>
+</div></header>
+<svg class="waves" viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V12C375 26 350 26 325 12S275 -2 250 12 200 26 175 12 125 -2 100 12 50 26 25 12 0 -2 0 12Z" fill="#141414"/><path d="M0 18C25 4 50 4 75 18S125 32 150 18 200 4 225 18 275 32 300 18 350 4 375 18 400 32 400 18V26H0Z" fill="var(--bg)"/></svg>
+
+<style>
+main{padding-top:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+.card h2{font-size:18px;display:flex;align-items:center;gap:10px}
+.n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--sun);color:#141414;display:grid;place-items:center;font-size:14px;font-family:Unbounded}
+.card.done .n{background:var(--ok);color:#fff}
+.hint{color:var(--mute);font-size:14px;margin:6px 0 10px}
+.row{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.pt{font-weight:700;font-size:18px}
+.pr{color:var(--mute);font-size:14px;font-style:italic}
+.es{font-size:15px}
+.ex{font-size:14px;color:var(--mute);margin-top:4px;display:flex;gap:8px;align-items:flex-start}
+.ex b{color:var(--ink);font-weight:500}
+.play{width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:15px}
+.play.sm{width:32px;height:32px;font-size:12px;flex:none}
+.play.on{background:var(--sun);color:#141414}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:transparent;font-weight:600}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.sun{background:var(--sun);color:#141414;border-color:var(--sun)}
+.check{margin-top:12px;width:100%;min-height:46px;border-radius:14px;border:2px dashed var(--line);background:transparent;font-weight:600}
+.card.done .check{border-style:solid;border-color:var(--ok);color:var(--ok)}
+.chunk{background:light-dark(#fff6d6,#2b2614);border-radius:14px;padding:12px;margin-top:10px}
+.chunk .pt{font-size:20px}
+.story p{margin:8px 0;display:flex;gap:8px;align-items:flex-start}
+.story .tr{display:block;color:var(--mute);font-size:14px}
+.story.hide .tr{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:500}
+.built{min-height:52px;border-bottom:2px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;padding:6px 0}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--warn);font-weight:600}
+.fc{min-height:150px;border-radius:16px;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:18px;margin:10px 0}
+.fc .pt{font-size:24px}
+.tag{font-size:12px;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.tag.w{background:#ffe1d4;color:#8a2c08}.tag.c{background:#d7f3e1;color:#0a5a2a}
+</style>
+<main class="wrap" id="view"></main>
+
+<style>
+nav{position:fixed;left:0;right:0;bottom:0;background:#141414;display:grid;grid-template-columns:repeat(4,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:5}
+nav button{background:none;border:0;color:#bdb5a7;font-size:12px;font-weight:600;min-height:52px;border-radius:12px;display:grid;place-items:center;gap:2px}
+nav button svg{width:22px;height:22px}
+nav button.on{color:#141414;background:var(--sun)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.day{aspect-ratio:1;border-radius:10px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:13px;font-weight:600}
+.day.d{background:var(--ok);color:#fff;border-color:var(--ok)}.day.t{outline:3px solid var(--sun)}.day.f{opacity:.55}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:8px 4px;border-top:1px solid var(--line);vertical-align:top}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:13px}}
+</style>
+<nav id="nav">
+  <button data-v="hoy" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>Hoy</button>
+  <button data-v="plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Plan</button>
+  <button data-v="hist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><rect x="3" y="15" width="4" height="6" rx="1"/><rect x="17" y="15" width="4" height="6" rx="1"/></svg>Historias</button>
+  <button data-v="ajustes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>Aviso</button>
+</nav>
+<script src="data/curso.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
